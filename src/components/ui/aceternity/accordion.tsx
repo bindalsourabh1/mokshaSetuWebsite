@@ -27,12 +27,12 @@ export const Accordion = ({
               onClick={() => setOpen(isOpen ? null : i)}
               className="flex w-full items-center justify-between gap-4 py-5 text-left"
             >
-              <span className="font-display text-lg font-medium text-cream">
+              <span className="font-display text-lg font-medium text-mist">
                 {item.q}
               </span>
               <span
                 className={cn(
-                  "shrink-0 text-xl text-gold transition-transform duration-200",
+                  "shrink-0 text-xl text-iris transition-transform duration-200",
                   isOpen && "rotate-45"
                 )}
                 aria-hidden
@@ -49,7 +49,7 @@ export const Accordion = ({
                   transition={{ duration: 0.25, ease: "easeInOut" }}
                   className="overflow-hidden"
                 >
-                  <p className="pb-6 leading-relaxed text-cream/70">{item.a}</p>
+                  <p className="pb-6 leading-relaxed text-mist/70">{item.a}</p>
                 </motion.div>
               )}
             </AnimatePresence>

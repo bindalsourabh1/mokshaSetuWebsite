@@ -13,7 +13,7 @@ export function Navbar() {
   const cta = (
     <Link
       href={brand.appStoreUrl}
-      className="inline-flex h-9 items-center rounded-full bg-gold px-4 text-sm font-semibold text-navy transition-colors hover:bg-gold-soft"
+      className="inline-flex h-9 items-center rounded-full bg-gradient-to-r from-iris to-fuchsia-400 px-4 text-sm font-semibold text-white transition-all hover:opacity-90"
     >
       Get the App
     </Link>
@@ -30,7 +30,7 @@ export function Navbar() {
             className="mr-2 flex items-center gap-2 border-r border-white/10 pr-4"
           >
             <DiyaMark className="h-7 w-7" />
-            <span className="font-display text-lg font-semibold tracking-wide text-cream">
+            <span className="font-display text-lg font-semibold tracking-wide text-mist">
               {brand.name}
             </span>
           </Link>

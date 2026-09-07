@@ -1,4 +1,4 @@
-// The hero visual — a glowing gold bridge connecting "You" (the saver) and
+// The hero visual — a glowing iris bridge connecting "You" (the saver) and
 // "Your family" (the ones the savings are for). Pure SVG + CSS animation.
 
 import { cn } from "@/lib/utils";
@@ -15,9 +15,9 @@ export function BridgeVisual({ className }: { className?: string }) {
     >
       <defs>
         <linearGradient id="bridge-arc" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#c9a24b" stopOpacity="0.2" />
-          <stop offset="50%" stopColor="#e7cf95" />
-          <stop offset="100%" stopColor="#c9a24b" stopOpacity="0.2" />
+          <stop offset="0%" stopColor="#8b7cf6" stopOpacity="0.2" />
+          <stop offset="50%" stopColor="#c4b8fb" />
+          <stop offset="100%" stopColor="#8b7cf6" stopOpacity="0.2" />
         </linearGradient>
         <filter id="bridge-glow" x="-50%" y="-50%" width="200%" height="200%">
           <feGaussianBlur stdDeviation="6" />
@@ -26,7 +26,7 @@ export function BridgeVisual({ className }: { className?: string }) {
 
       <path
         d="M60 130 Q300 20 540 130"
-        stroke="#c9a24b"
+        stroke="#8b7cf6"
         strokeWidth="6"
         strokeOpacity="0.18"
         filter="url(#bridge-glow)"
@@ -40,28 +40,28 @@ export function BridgeVisual({ className }: { className?: string }) {
       />
       <path
         d="M60 130 Q300 20 540 130"
-        stroke="#e7cf95"
+        stroke="#c4b8fb"
         strokeWidth="2"
         strokeDasharray="6 16"
         className="animate-bridge-flow"
         fill="none"
       />
 
-      <path d="M40 170 H560" stroke="#c9a24b" strokeOpacity="0.45" strokeWidth="2" />
-      <path d="M156 95 V170 M252 77 V170 M300 75 V170 M348 77 V170 M444 95 V170" stroke="#c9a24b" strokeOpacity="0.35" strokeWidth="1.5" />
+      <path d="M40 170 H560" stroke="#8b7cf6" strokeOpacity="0.45" strokeWidth="2" />
+      <path d="M156 95 V170 M252 77 V170 M300 75 V170 M348 77 V170 M444 95 V170" stroke="#8b7cf6" strokeOpacity="0.35" strokeWidth="1.5" />
 
-      <circle cx="60" cy="170" r="7" fill="#e7cf95" />
-      <circle cx="60" cy="170" r="14" fill="#e7cf95" fillOpacity="0.2" />
-      <circle cx="540" cy="170" r="7" fill="#e7cf95" />
-      <circle cx="540" cy="170" r="14" fill="#e7cf95" fillOpacity="0.2" />
+      <circle cx="60" cy="170" r="7" fill="#c4b8fb" />
+      <circle cx="60" cy="170" r="14" fill="#c4b8fb" fillOpacity="0.2" />
+      <circle cx="540" cy="170" r="7" fill="#c4b8fb" />
+      <circle cx="540" cy="170" r="14" fill="#c4b8fb" fillOpacity="0.2" />
 
-      <text x="60" y="212" textAnchor="middle" fill="#f7f4ec" fontSize="15" fontFamily="var(--font-fraunces), Georgia, serif">
+      <text x="60" y="212" textAnchor="middle" fill="#f2f2f7" fontSize="15" fontFamily="var(--font-sora), Georgia, serif">
         You
       </text>
-      <text x="540" y="212" textAnchor="middle" fill="#f7f4ec" fontSize="15" fontFamily="var(--font-fraunces), Georgia, serif">
+      <text x="540" y="212" textAnchor="middle" fill="#f2f2f7" fontSize="15" fontFamily="var(--font-sora), Georgia, serif">
         Your family
       </text>
-      <text x="300" y="38" textAnchor="middle" fill="#e7cf95" fillOpacity="0.85" fontSize="13" letterSpacing="3" fontFamily="var(--font-inter), system-ui, sans-serif">
+      <text x="300" y="38" textAnchor="middle" fill="#c4b8fb" fillOpacity="0.85" fontSize="13" letterSpacing="3" fontFamily="var(--font-dm-sans), system-ui, sans-serif">
         MOKSHASETU
       </text>
     </svg>

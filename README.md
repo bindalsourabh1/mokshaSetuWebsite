@@ -17,8 +17,8 @@ One person saves for their family their whole life. After they're gone, that sam
 - Next.js (App Router) + TypeScript + Tailwind CSS v4 — 100% static, no backend
 - [Aceternity UI](https://ui.aceternity.com/components) free components (adapted to the MokshaSetu palette) in `src/components/ui/aceternity/`
 - `motion` + `clsx` + `tailwind-merge`
-- Fonts: Fraunces (display serif) + Inter (body) via `next/font`
-- Theme: dark navy `#0f1b3d` + gold `#c9a24b` — the diya 🪔 palette from the app's design language
+- Fonts: Sora (display) + DM Sans (body) via `next/font`
+- Theme: graphite `#101014` + iris `#8b7cf6` — a modern SaaS look, deliberately different from the app's navy/gold palette
 
 ## Getting started
 

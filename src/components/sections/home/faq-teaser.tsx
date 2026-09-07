@@ -11,12 +11,12 @@ export function FaqTeaser() {
           {faqItems.slice(0, 3).map((item) => (
             <div
               key={item.q}
-              className="rounded-2xl border border-white/10 bg-paper/[0.03] p-6"
+              className="rounded-2xl border border-white/10 bg-card/[0.03] p-6"
             >
-              <h3 className="font-display text-lg font-semibold text-cream">
+              <h3 className="font-display text-lg font-semibold text-mist">
                 {item.q}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-cream/65">
+              <p className="mt-2 text-sm leading-relaxed text-mist/65">
                 {item.a}
               </p>
             </div>
@@ -25,7 +25,7 @@ export function FaqTeaser() {
         <div className="mt-10 text-center">
           <Link
             href="/faq"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-gold-soft transition-colors hover:text-gold"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-iris-soft transition-colors hover:text-iris"
           >
             Read all questions
             <span aria-hidden>→</span>

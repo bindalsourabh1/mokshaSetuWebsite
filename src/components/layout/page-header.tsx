@@ -18,15 +18,19 @@ export function PageHeader({
         className
       )}
     >
-      <div className="absolute inset-0 bg-grid-navy [mask-image:radial-gradient(ellipse_at_top,black_20%,transparent_70%)]" />
+      <div className="absolute inset-0 bg-grid-graphite [mask-image:radial-gradient(ellipse_at_top,black_20%,transparent_70%)]" />
+      <div
+        aria-hidden
+        className="absolute left-1/2 top-0 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-iris/10 blur-[110px]"
+      />
       <div className="relative mx-auto max-w-3xl px-6 text-center">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-iris">
           {eyebrow}
         </p>
-        <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-cream sm:text-5xl">
+        <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-mist sm:text-5xl">
           {title}
         </h1>
-        <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-cream/70">
+        <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-mist/70">
           {sub}
         </p>
       </div>

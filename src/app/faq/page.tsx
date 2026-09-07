@@ -23,11 +23,11 @@ export default function FaqPage() {
       <section className="py-20">
         <div className="mx-auto max-w-3xl px-6">
           <Accordion items={faqItems} />
-          <p className="mt-12 text-center text-sm text-cream/60">
+          <p className="mt-12 text-center text-sm text-mist/60">
             {contactLine}{" "}
             <a
               href={`mailto:${brand.email}`}
-              className="font-medium text-gold-soft transition-colors hover:text-gold"
+              className="font-medium text-iris-soft transition-colors hover:text-iris"
             >
               {brand.email}
             </a>

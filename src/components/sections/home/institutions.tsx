@@ -11,13 +11,13 @@ export function InstitutionsSection() {
           eyebrow={institutionsSection.eyebrow}
           title={institutionsSection.heading}
         />
-        <p className="mx-auto mt-6 max-w-3xl text-center leading-relaxed text-cream/70">
+        <p className="mx-auto mt-6 max-w-3xl text-center leading-relaxed text-mist/70">
           {institutionsSection.body}
         </p>
         <ul className="mx-auto mt-10 max-w-3xl space-y-3">
           {institutionsSection.points.map((point) => (
-            <li key={point} className="flex items-start gap-3 text-cream/75">
-              <span className="mt-0.5 text-gold" aria-hidden>
+            <li key={point} className="flex items-start gap-3 text-mist/75">
+              <span className="mt-0.5 text-iris" aria-hidden>
                 ✦
               </span>
               <span className="text-sm leading-relaxed">{point}</span>
@@ -30,7 +30,7 @@ export function InstitutionsSection() {
             href={institutionsSection.cta.href}
           />
         </div>
-        <p className="mt-16 text-center text-xs text-cream/45">
+        <p className="mt-16 text-center text-xs text-mist/45">
           {institutionsSection.marqueeCaption}
         </p>
         <InfiniteMovingCards

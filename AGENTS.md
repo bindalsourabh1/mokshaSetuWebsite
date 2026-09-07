@@ -44,21 +44,23 @@ The site is inspired by nexheir.com's narrative structure, with one core differe
 - Fonts: Fraunces (`--font-fraunces`, display/serif) + Inter (`--font-inter`, body) via `next/font`, exposed as `font-display` / `font-sans`.
 - Recurring page furniture (SectionHeading, PageHeader, PrimaryCta/SecondaryCta/AppStoreBadges, DiyaMark, Navbar, Footer) lives in `src/components/layout/`. Home-page sections live in `src/components/sections/home/`.
 
-## Design system (dark navy + gold, from the app's docs/prototype.html palette)
+## Design system (Graphite & Iris — the website's own palette)
+
+> Palette decision (Sep 2026, user): the site deliberately does **not** mirror the app's navy/gold theme. Do not reintroduce navy/gold tokens or hex values.
 
 | Token | Value | Use |
 |---|---|---|
-| `--color-navy` | `#0f1b3d` | page background |
-| `--color-navy-deep` | `#0a1226` | darker bands (footer, security teaser) |
-| `--color-navy-soft` | `#16244c` | gradients on tiles |
-| `--color-gold` | `#c9a24b` | brand accent, CTAs |
-| `--color-gold-soft` | `#e7cf95` | accent text on dark |
-| `--color-cream` | `#f7f4ec` | primary text |
-| `--color-paper` | `#fffdf8` | card tint (`bg-paper/[0.03]`) |
-| `--color-muted-ink` | `#6b7280` | secondary text |
-| `--color-brand-green` / `--color-brand-red` | `#1f9d6b` / `#c14b4b` | success / danger (no-nominee flags) |
+| `--color-graphite` | `#101014` | page background |
+| `--color-graphite-deep` | `#0b0b0f` | darker bands (footer, security teaser, how-it-works) |
+| `--color-graphite-soft` | `#1a1a22` | raised surfaces |
+| `--color-iris` | `#8b7cf6` | brand accent, CTAs (gradient to `fuchsia-400`) |
+| `--color-iris-soft` | `#c4b8fb` | accent text on dark, eyebrows |
+| `--color-mist` | `#f2f2f7` | primary text |
+| `--color-card` | `#f5f4ff` | card tint (`bg-card/[0.03]`) |
+| `--color-muted-ink` | `#8e8e9a` | secondary text |
+| `--color-brand-green` / `--color-brand-red` | `#34d399` / `#f87171` | success / danger (no-nominee flags) |
 
-Serif display headings (`font-display`) over sans body. The diya motif (`DiyaMark`) is the logo mark. Animations are Tailwind v4 `@theme` tokens: `animate-spotlight`, `animate-marquee`, `animate-bridge-flow`; plus the `.bg-grid-navy` utility in `globals.css`.
+Sans display headings (`font-display` → Sora) over sans body (`font-sans` → DM Sans). The diya motif (`DiyaMark`) is the logo mark, recolored to the iris gradient. CTAs use the iris→fuchsia gradient with an iris glow; cards get hover lift + iris shadow. Animations are Tailwind v4 `@theme` tokens: `animate-spotlight`, `animate-marquee`, `animate-bridge-flow`; plus the `.bg-grid-graphite` utility in `globals.css`.
 
 ## Commands
 

@@ -20,13 +20,20 @@ export function SectionHeading({
       )}
     >
       {eyebrow && (
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-iris-soft">
           {eyebrow}
         </p>
       )}
-      <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-cream sm:text-4xl">
+      <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-mist sm:text-4xl">
         {title}
       </h2>
+      <div
+        aria-hidden
+        className={cn(
+          "mt-5 h-px w-16 bg-gradient-to-r from-transparent via-iris to-transparent",
+          align === "center" && "mx-auto"
+        )}
+      />
     </div>
   );
 }

@@ -5,8 +5,12 @@ import { fetchedSection } from "@/lib/content";
 
 function TileHeader({ emoji }: { emoji: string }) {
   return (
-    <div className="relative flex h-32 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-navy-soft/60 via-navy-deep to-navy">
-      <div className="absolute inset-0 bg-grid-navy opacity-40" />
+    <div className="relative flex h-32 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-iris/20 via-graphite-deep to-graphite">
+      <div className="absolute inset-0 bg-grid-graphite opacity-40" />
+      <div
+        aria-hidden
+        className="absolute -bottom-10 left-1/2 h-24 w-40 -translate-x-1/2 rounded-full bg-iris/25 blur-2xl"
+      />
       <span className="relative text-4xl" aria-hidden>
         {emoji}
       </span>
@@ -19,11 +23,11 @@ export function FetchedSection() {
     <section className="relative py-24">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeading eyebrow={fetchedSection.eyebrow} title={fetchedSection.heading} />
-        <p className="mt-6 text-center font-display text-2xl text-cream/85">
+        <p className="mt-6 text-center font-display text-2xl text-mist/85">
           Every rupee,{" "}
           <FlipWords
             words={fetchedSection.flipWords}
-            className="text-gold-soft"
+            className="text-iris-soft"
           />
         </p>
         <BentoGrid className="mt-12">

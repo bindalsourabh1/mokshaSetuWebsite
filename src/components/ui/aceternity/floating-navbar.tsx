@@ -41,7 +41,7 @@ export const FloatingNav = ({
         animate={{ y: visible ? 0 : -140, opacity: visible ? 1 : 0 }}
         transition={{ duration: 0.25, ease: "easeInOut" }}
         className={cn(
-          "fixed inset-x-0 top-4 z-[5000] mx-auto flex max-w-fit items-center justify-center gap-1 rounded-full border border-white/10 bg-navy/80 px-4 py-2 shadow-[0_8px_32px_rgba(0,0,0,0.35)] backdrop-blur-md md:top-6",
+          "fixed inset-x-0 top-4 z-[5000] mx-auto flex max-w-fit items-center justify-center gap-1 rounded-full border border-white/10 bg-graphite/80 px-4 py-2 shadow-[0_8px_32px_rgba(0,0,0,0.35)] backdrop-blur-md md:top-6",
           className
         )}
       >
@@ -51,7 +51,7 @@ export const FloatingNav = ({
             <Link
               key={item.link}
               href={item.link}
-              className="rounded-full px-3 py-1.5 text-sm text-cream/75 transition-colors hover:bg-white/5 hover:text-cream"
+              className="rounded-full px-3 py-1.5 text-sm text-mist/75 transition-colors hover:bg-white/5 hover:text-mist"
             >
               {item.name}
             </Link>
@@ -66,13 +66,13 @@ export const FloatingNav = ({
         >
           <span
             className={cn(
-              "h-0.5 w-5 rounded bg-cream transition-transform",
+              "h-0.5 w-5 rounded bg-mist transition-transform",
               mobileOpen && "translate-y-1 rotate-45"
             )}
           />
           <span
             className={cn(
-              "h-0.5 w-5 rounded bg-cream transition-transform",
+              "h-0.5 w-5 rounded bg-mist transition-transform",
               mobileOpen && "-translate-y-1 -rotate-45"
             )}
           />
@@ -84,7 +84,7 @@ export const FloatingNav = ({
         <motion.div
           initial={{ opacity: 0, y: -12 }}
           animate={{ opacity: 1, y: 0 }}
-          className="fixed inset-x-4 top-20 z-[4999] rounded-2xl border border-white/10 bg-navy/95 p-3 shadow-[0_16px_48px_rgba(0,0,0,0.45)] backdrop-blur-md md:hidden"
+          className="fixed inset-x-4 top-20 z-[4999] rounded-2xl border border-white/10 bg-graphite/95 p-3 shadow-[0_16px_48px_rgba(0,0,0,0.45)] backdrop-blur-md md:hidden"
         >
           <nav className="flex flex-col">
             {items.map((item) => (
@@ -92,7 +92,7 @@ export const FloatingNav = ({
                 key={item.link}
                 href={item.link}
                 onClick={() => setMobileOpen(false)}
-                className="rounded-xl px-4 py-3 text-sm text-cream/80 transition-colors hover:bg-white/5 hover:text-cream"
+                className="rounded-xl px-4 py-3 text-sm text-mist/80 transition-colors hover:bg-white/5 hover:text-mist"
               >
                 {item.name}
               </Link>

@@ -32,7 +32,7 @@ export default function HowItWorksPage() {
         </div>
       </section>
 
-      <section className="border-t border-white/5 bg-navy-deep py-20">
+      <section className="border-t border-white/5 bg-graphite-deep py-20">
         <SectionHeading
           eyebrow={nomineeJourney.emoji + " " + nomineeJourney.title}
           title="Claim what was left for you"
@@ -48,27 +48,27 @@ export default function HowItWorksPage() {
             eyebrow="Behind the scenes"
             title={behindTheScenes.title}
           />
-          <p className="mt-6 text-center font-display text-2xl text-gold-soft">
+          <p className="mt-6 text-center font-display text-2xl text-iris-soft">
             {behindTheScenes.intro}
           </p>
           <ul className="mt-12 space-y-4">
             {behindTheScenes.items.map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 rounded-xl border border-white/10 bg-paper/[0.03] p-5"
+                className="flex items-start gap-3 rounded-xl border border-white/10 bg-card/[0.03] p-5"
               >
-                <span className="mt-0.5 text-gold" aria-hidden>
+                <span className="mt-0.5 text-iris" aria-hidden>
                   ✦
                 </span>
-                <span className="leading-relaxed text-cream/75">{item}</span>
+                <span className="leading-relaxed text-mist/75">{item}</span>
               </li>
             ))}
           </ul>
           <figure className="mt-16 text-center">
-            <blockquote className="font-display text-2xl font-medium leading-snug text-gold-soft sm:text-3xl">
+            <blockquote className="font-display text-2xl font-medium leading-snug text-iris-soft sm:text-3xl">
               “{guardrail.quote}”
             </blockquote>
-            <figcaption className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-cream/55">
+            <figcaption className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-mist/55">
               {guardrail.body}
             </figcaption>
           </figure>

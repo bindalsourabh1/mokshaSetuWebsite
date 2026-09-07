@@ -15,23 +15,23 @@ function StoryCard({
     <div
       className={
         tone === "planner"
-          ? "rounded-2xl border border-gold/25 bg-gold/[0.06] p-8"
+          ? "rounded-2xl border border-iris/25 bg-iris/[0.06] p-8"
           : "rounded-2xl border border-brand-red/30 bg-brand-red/[0.05] p-8"
       }
     >
       <p
         className={
           tone === "planner"
-            ? "text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft"
+            ? "text-xs font-semibold uppercase tracking-[0.2em] text-iris-soft"
             : "text-xs font-semibold uppercase tracking-[0.2em] text-brand-red"
         }
       >
         {role}
       </p>
-      <h3 className="mt-3 font-display text-2xl font-semibold text-cream">
+      <h3 className="mt-3 font-display text-2xl font-semibold text-mist">
         {title}
       </h3>
-      <p className="mt-4 leading-relaxed text-cream/70">{body}</p>
+      <p className="mt-4 leading-relaxed text-mist/70">{body}</p>
     </div>
   );
 }
@@ -41,10 +41,10 @@ export function ProblemSection() {
     <section className="relative py-24">
       <div className="mx-auto max-w-5xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-iris">
             {problemSection.eyebrow}
           </p>
-          <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-cream sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-mist sm:text-4xl">
             {problemSection.heading}
           </h2>
         </div>
@@ -63,12 +63,12 @@ export function ProblemSection() {
           />
           <div
             aria-hidden
-            className="absolute left-1/2 top-1/2 hidden h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-gold/40 bg-navy text-lg text-gold-soft md:flex"
+            className="absolute left-1/2 top-1/2 hidden h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-iris/40 bg-graphite text-lg text-iris-soft md:flex"
           >
             🪔
           </div>
         </div>
-        <p className="mx-auto mt-12 max-w-2xl text-center font-display text-xl leading-relaxed text-gold-soft sm:text-2xl">
+        <p className="mx-auto mt-12 max-w-2xl text-center font-display text-xl leading-relaxed text-iris-soft sm:text-2xl">
           {problemSection.closing}
         </p>
       </div>
