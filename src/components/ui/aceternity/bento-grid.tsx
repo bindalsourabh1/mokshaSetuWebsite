@@ -1,0 +1,56 @@
+// Adapted from Aceternity UI (https://ui.aceternity.com/components/bento-grid) — free component.
+
+import { cn } from "@/lib/utils";
+
+export const BentoGrid = ({
+  className,
+  children,
+}: {
+  className?: string;
+  children?: React.ReactNode;
+}) => {
+  return (
+    <div
+      className={cn(
+        "mx-auto grid max-w-7xl grid-cols-1 gap-4 md:auto-rows-[19rem] md:grid-cols-3",
+        className
+      )}
+    >
+      {children}
+    </div>
+  );
+};
+
+export const BentoGridItem = ({
+  className,
+  title,
+  description,
+  header,
+  icon,
+}: {
+  className?: string;
+  title: string | React.ReactNode;
+  description: string | React.ReactNode;
+  header: React.ReactNode;
+  icon: React.ReactNode;
+}) => {
+  return (
+    <div
+      className={cn(
+        "group/bento relative row-span-1 flex flex-col justify-between space-y-4 overflow-hidden rounded-xl border border-white/10 bg-paper/[0.03] p-5 transition duration-200 hover:border-gold/30 hover:shadow-[0_0_30px_rgba(201,162,75,0.12)]",
+        className
+      )}
+    >
+      {header}
+      <div className="transition duration-200 group-hover/bento:translate-x-2">
+        <div className="flex items-center gap-2 font-display text-lg font-semibold text-cream">
+          {icon}
+          {title}
+        </div>
+        <p className="mt-2 text-sm leading-relaxed text-cream/60">
+          {description}
+        </p>
+      </div>
+    </div>
+  );
+};

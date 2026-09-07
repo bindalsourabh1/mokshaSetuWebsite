@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MokshaSetu Website
 
-## Getting Started
+**The bridge between what you built and who you built it for.** The marketing site for MokshaSetu — an app that helps Indian families plan and settle a loved one's digital legacy on the India Stack (Aadhaar · DigiLocker · Account Aggregator/DEPA · UDGAM · DPDP Act §14). Built for Moonshot Avishkar 2026.
 
-First, run the development server:
+The app lives at [KumarRishaABH/MokshaSetu](https://github.com/KumarRishaABH/MokshaSetu).
+
+## The story this site tells
+
+One person saves for their family their whole life. After they're gone, that same family can't reach the money — ₹78,213 Cr of unclaimed deposits sit in Indian banks (RBI 2024). MokshaSetu is the bridge between the two ends:
+
+- **Fetched, not typed** — assets and existing nominations come straight from institutions via the Account Aggregator framework; no-nominee accounts are flagged in red; adding a nominee happens via institution tie-ups or a redirect to the institution's own website.
+- **Two journeys, one bridge** — the planner sets everything up once; the nominee claims with dignity after verification.
+- **We verify; we never move money or take title** — a claim sends a verified claim packet to the institution, and the institution credits the family directly.
+
+## Stack
+
+- Next.js (App Router) + TypeScript + Tailwind CSS v4 — 100% static, no backend
+- [Aceternity UI](https://ui.aceternity.com/components) free components (adapted to the MokshaSetu palette) in `src/components/ui/aceternity/`
+- `motion` + `clsx` + `tailwind-merge`
+- Fonts: Fraunces (display serif) + Inter (body) via `next/font`
+- Theme: dark navy `#0f1b3d` + gold `#c9a24b` — the diya 🪔 palette from the app's design language
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+```bash
+npm run lint    # eslint (zero errors expected)
+npm run build   # production build (must pass)
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/                     # routes: /, /how-it-works, /security, /faq
+├── components/
+│   ├── layout/              # navbar, footer, page header, CTAs, diya mark
+│   ├── sections/home/       # one file per home-page section
+│   └── ui/aceternity/       # Aceternity UI components (adapted)
+└── lib/
+    ├── content.ts           # ALL copy & data — single source of truth
+    └── utils.ts             # cn() class merge helper
+```
 
-## Learn More
+Agents: read [AGENTS.md](AGENTS.md) before contributing — brand rules, page scope, and conventions live there.
 
-To learn more about Next.js, take a look at the following resources:
+## Placeholders
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- App store links (`#`) go live when the app is published.
+- Emails: `hello@mokshasetu.com` (contact) · `partnerships@mokshasetu.com` (institutions).

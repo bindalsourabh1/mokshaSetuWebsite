@@ -1,0 +1,81 @@
+import type { Metadata } from "next";
+import { PageHeader } from "@/components/layout/page-header";
+import { FinalCta } from "@/components/sections/home/final-cta";
+import { SectionHeading } from "@/components/layout/section-heading";
+import { guardrail, indiaStack, securityPage, securityPillars } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "Security",
+  description: securityPage.header.sub,
+};
+
+export default function SecurityPage() {
+  const { header } = securityPage;
+
+  return (
+    <>
+      <PageHeader
+        eyebrow={header.eyebrow}
+        title={header.title}
+        sub={header.sub}
+      />
+
+      <section className="py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <SectionHeading eyebrow="The five pillars" title="How MokshaSetu protects your family" />
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {securityPillars.map((pillar) => (
+              <div
+                key={pillar.title}
+                className={
+                  pillar.highlight
+                    ? "rounded-2xl border border-gold/40 bg-gold/[0.07] p-8 shadow-[0_0_36px_rgba(201,162,75,0.15)]"
+                    : "rounded-2xl border border-white/10 bg-paper/[0.03] p-8"
+                }
+              >
+                <span className="text-3xl" aria-hidden>
+                  {pillar.emoji}
+                </span>
+                <h3 className="mt-4 font-display text-xl font-semibold text-cream">
+                  {pillar.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-cream/65">
+                  {pillar.body}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-white/5 bg-navy-deep py-20">
+        <div className="mx-auto max-w-5xl px-6 text-center">
+          <SectionHeading
+            eyebrow="The stack"
+            title="Verification at every step"
+          />
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+            {indiaStack.map((chip) => (
+              <span
+                key={chip}
+                className="rounded-full border border-gold/25 bg-gold/[0.08] px-4 py-2 text-sm text-gold-soft"
+              >
+                {chip}
+              </span>
+            ))}
+          </div>
+          <figure className="mx-auto mt-16 max-w-3xl">
+            <blockquote className="font-display text-2xl font-medium leading-snug text-cream sm:text-3xl">
+              “{guardrail.quote}”
+            </blockquote>
+            <figcaption className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-cream/55">
+              {guardrail.body}
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <FinalCta />
+    </>
+  );
+}
