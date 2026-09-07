@@ -28,10 +28,22 @@ export const hero = {
   sub: "MokshaSetu fetches every account, policy and nomination straight from your institutions — so your family never has to chase what you left behind.",
   primaryCta: { label: "Get the App", href: brand.appStoreUrl },
   secondaryCta: { label: "See how it works", href: "/how-it-works" },
-  trustChips: [
-    "Fetched, not typed",
-    "End-to-end encrypted",
-    "We never touch your money",
+  trustBadges: [
+    {
+      icon: "🔐",
+      title: "End-to-end encrypted",
+      body: "Your data is unreadable to everyone — even MokshaSetu.",
+    },
+    {
+      icon: "🛡️",
+      title: "Your data is safe",
+      body: "Readable only by a verified nominee, after death is verified.",
+    },
+    {
+      icon: "🏦",
+      title: "We never touch your money",
+      body: "Institutions credit your family directly, by name.",
+    },
   ],
 };
 

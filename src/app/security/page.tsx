@@ -39,7 +39,7 @@ export default function SecurityPage() {
                 <h3 className="mt-4 font-display text-xl font-semibold text-mist">
                   {pillar.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-mist/65">
+                <p className="mt-3 text-base leading-relaxed text-mist/65">
                   {pillar.body}
                 </p>
               </div>

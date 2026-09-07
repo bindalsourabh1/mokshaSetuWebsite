@@ -39,17 +39,25 @@ export function HeroSection() {
           />
         </div>
         <AppStoreBadges className="mt-8" />
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          {hero.trustChips.map((chip) => (
-            <span
-              key={chip}
-              className="flex items-center gap-1.5 text-xs text-mist/55"
+        <div className="mx-auto mt-10 grid max-w-4xl gap-4 text-left sm:grid-cols-3">
+          {hero.trustBadges.map((badge) => (
+            <div
+              key={badge.title}
+              className="rounded-2xl border border-white/10 bg-card/[0.04] p-5 backdrop-blur-sm transition-colors duration-300 hover:border-iris/40"
             >
-              <span className="text-iris" aria-hidden>
-                ✦
-              </span>
-              {chip}
-            </span>
+              <div
+                className="flex h-10 w-10 items-center justify-center rounded-xl bg-iris/15 text-lg"
+                aria-hidden
+              >
+                {badge.icon}
+              </div>
+              <h3 className="mt-4 font-display text-base font-semibold text-mist">
+                {badge.title}
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-mist/60">
+                {badge.body}
+              </p>
+            </div>
           ))}
         </div>
         <BridgeVisual className="mx-auto mt-16" />

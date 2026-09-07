@@ -14,15 +14,19 @@ export function SecurityTeaser() {
           {securityPillars.slice(0, 3).map((pillar) => (
             <div
               key={pillar.title}
-              className="rounded-2xl border border-white/10 bg-card/[0.03] p-8"
+              className={
+                pillar.highlight
+                  ? "rounded-2xl border border-iris/40 bg-iris/[0.07] p-8 shadow-[0_0_36px_rgba(139,124,246,0.15)]"
+                  : "rounded-2xl border border-white/10 bg-card/[0.03] p-8"
+              }
             >
               <span className="text-3xl" aria-hidden>
                 {pillar.emoji}
               </span>
-              <h3 className="mt-4 font-display text-lg font-semibold text-mist">
+              <h3 className="mt-4 font-display text-xl font-semibold text-mist">
                 {pillar.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-mist/65">
+              <p className="mt-3 text-base leading-relaxed text-mist/65">
                 {pillar.body}
               </p>
             </div>
