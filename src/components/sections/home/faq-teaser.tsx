@@ -25,7 +25,7 @@ export function FaqTeaser() {
         <div className="mt-10 text-center">
           <Link
             href="/faq"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-iris-soft transition-colors hover:text-iris"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-soft transition-colors hover:text-emerald"
           >
             Read all questions
             <span aria-hidden>→</span>

@@ -48,7 +48,7 @@ export default function HowItWorksPage() {
             eyebrow="Behind the scenes"
             title={behindTheScenes.title}
           />
-          <p className="mt-6 text-center font-display text-2xl text-iris-soft">
+          <p className="mt-6 text-center font-display text-2xl text-emerald-soft">
             {behindTheScenes.intro}
           </p>
           <ul className="mt-12 space-y-4">
@@ -57,7 +57,7 @@ export default function HowItWorksPage() {
                 key={item}
                 className="flex items-start gap-3 rounded-xl border border-white/10 bg-card/[0.03] p-5"
               >
-                <span className="mt-0.5 text-iris" aria-hidden>
+                <span className="mt-0.5 text-emerald" aria-hidden>
                   ✦
                 </span>
                 <span className="leading-relaxed text-mist/75">{item}</span>
@@ -65,7 +65,7 @@ export default function HowItWorksPage() {
             ))}
           </ul>
           <figure className="mt-16 text-center">
-            <blockquote className="font-display text-2xl font-medium leading-snug text-iris-soft sm:text-3xl">
+            <blockquote className="font-display text-2xl font-medium leading-snug text-emerald-soft sm:text-3xl">
               “{guardrail.quote}”
             </blockquote>
             <figcaption className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-mist/55">

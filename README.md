@@ -18,7 +18,7 @@ One person saves for their family their whole life. After they're gone, that sam
 - [Aceternity UI](https://ui.aceternity.com/components) free components (adapted to the MokshaSetu palette) in `src/components/ui/aceternity/`
 - `motion` + `clsx` + `tailwind-merge`
 - Fonts: Sora (display) + DM Sans (body) via `next/font`
-- Theme: graphite `#101014` + iris `#8b7cf6` — a modern SaaS look, deliberately different from the app's navy/gold palette
+- Theme: graphite `#0c1210` + emerald `#10b981` — dark and trust-oriented (green = security, money, safety); deliberately different from the app's navy/gold palette
 
 ## Getting started
 

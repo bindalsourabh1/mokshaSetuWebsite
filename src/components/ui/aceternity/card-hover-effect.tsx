@@ -32,7 +32,7 @@ export const HoverEffect = ({
           <AnimatePresence>
             {hoveredIndex === idx && (
               <motion.span
-                className="absolute inset-0 block h-full w-full rounded-3xl bg-iris/10"
+                className="absolute inset-0 block h-full w-full rounded-3xl bg-emerald/10"
                 layoutId="hoverBackground"
                 initial={{ opacity: 0 }}
                 animate={{
@@ -46,8 +46,8 @@ export const HoverEffect = ({
               />
             )}
           </AnimatePresence>
-          <div className="relative z-20 h-full w-full overflow-hidden rounded-2xl border border-white/10 bg-card/[0.03] p-6 transition-all duration-300 group-hover:border-iris/30">
-            <h3 className="font-display text-lg font-semibold text-iris-soft">
+          <div className="relative z-20 h-full w-full overflow-hidden rounded-2xl border border-white/10 bg-card/[0.03] p-6 transition-all duration-300 group-hover:border-emerald/30">
+            <h3 className="font-display text-lg font-semibold text-emerald-soft">
               {item.title}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-mist/60">

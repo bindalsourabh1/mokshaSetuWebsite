@@ -44,23 +44,23 @@ The site is inspired by nexheir.com's narrative structure, with one core differe
 - Fonts: Fraunces (`--font-fraunces`, display/serif) + Inter (`--font-inter`, body) via `next/font`, exposed as `font-display` / `font-sans`.
 - Recurring page furniture (SectionHeading, PageHeader, PrimaryCta/SecondaryCta/AppStoreBadges, DiyaMark, Navbar, Footer) lives in `src/components/layout/`. Home-page sections live in `src/components/sections/home/`.
 
-## Design system (Graphite & Iris — the website's own palette)
+## Design system (Graphite & Emerald — the trust palette)
 
-> Palette decision (Sep 2026, user): the site deliberately does **not** mirror the app's navy/gold theme. Do not reintroduce navy/gold tokens or hex values.
+> Palette decisions (Sep 2026): v1 mirrored the app's navy/gold — dropped. v2 iris/purple — dropped by user ("purple is not good"). Current: **dark mode, emerald accent** — green reads as security, money and safety, which is the product's core promise. Do not reintroduce navy/gold or purple tokens.
 
 | Token | Value | Use |
 |---|---|---|
-| `--color-graphite` | `#101014` | page background |
-| `--color-graphite-deep` | `#0b0b0f` | darker bands (footer, security teaser, how-it-works) |
-| `--color-graphite-soft` | `#1a1a22` | raised surfaces |
-| `--color-iris` | `#8b7cf6` | brand accent, CTAs (gradient to `fuchsia-400`) |
-| `--color-iris-soft` | `#c4b8fb` | accent text on dark, eyebrows |
-| `--color-mist` | `#f2f2f7` | primary text |
-| `--color-card` | `#f5f4ff` | card tint (`bg-card/[0.03]`) |
-| `--color-muted-ink` | `#8e8e9a` | secondary text |
+| `--color-graphite` | `#0c1210` | page background (green-tinted near-black) |
+| `--color-graphite-deep` | `#070b09` | darker bands (footer, security teaser, how-it-works) |
+| `--color-graphite-soft` | `#14201b` | raised surfaces |
+| `--color-emerald` | `#10b981` | brand accent, CTAs (gradient to `teal-300`, dark text on top) |
+| `--color-emerald-soft` | `#6ee7b7` | accent text on dark, eyebrows |
+| `--color-mist` | `#eff5f2` | primary text |
+| `--color-card` | `#e9f6ef` | card tint (`bg-card/[0.03]`) |
+| `--color-muted-ink` | `#8c9791` | secondary text |
 | `--color-brand-green` / `--color-brand-red` | `#34d399` / `#f87171` | success / danger (no-nominee flags) |
 
-Sans display headings (`font-display` → Sora) over sans body (`font-sans` → DM Sans). The diya motif (`DiyaMark`) is the logo mark, recolored to the iris gradient. CTAs use the iris→fuchsia gradient with an iris glow; cards get hover lift + iris shadow. Animations are Tailwind v4 `@theme` tokens: `animate-spotlight`, `animate-marquee`, `animate-bridge-flow`; plus the `.bg-grid-graphite` utility in `globals.css`.
+Sans display headings (`font-display` → Sora) over sans body (`font-sans` → DM Sans). The diya motif (`DiyaMark`) is the logo mark, recolored to the emerald gradient. CTAs use the emerald→teal gradient with dark text for contrast and trust; cards get hover lift + emerald shadow. Animations are Tailwind v4 `@theme` tokens: `animate-spotlight`, `animate-marquee`, `animate-bridge-flow`; plus the `.bg-grid-graphite` utility in `globals.css`.
 
 ## Commands
 

@@ -16,7 +16,7 @@ export function SecurityTeaser() {
               key={pillar.title}
               className={
                 pillar.highlight
-                  ? "rounded-2xl border border-iris/40 bg-iris/[0.07] p-8 shadow-[0_0_36px_rgba(139,124,246,0.15)]"
+                  ? "rounded-2xl border border-emerald/40 bg-emerald/[0.07] p-8 shadow-[0_0_36px_rgba(16,185,129,0.15)]"
                   : "rounded-2xl border border-white/10 bg-card/[0.03] p-8"
               }
             >
@@ -33,7 +33,7 @@ export function SecurityTeaser() {
           ))}
         </div>
         <figure className="mx-auto mt-16 max-w-3xl text-center">
-          <blockquote className="font-display text-2xl font-medium leading-snug text-iris-soft sm:text-3xl">
+          <blockquote className="font-display text-2xl font-medium leading-snug text-emerald-soft sm:text-3xl">
             “{guardrail.quote}”
           </blockquote>
           <figcaption className="mt-4 text-sm text-mist/55">
@@ -43,7 +43,7 @@ export function SecurityTeaser() {
         <div className="mt-12 text-center">
           <Link
             href="/security"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-iris-soft transition-colors hover:text-iris"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-soft transition-colors hover:text-emerald"
           >
             Explore security in detail
             <span aria-hidden>→</span>

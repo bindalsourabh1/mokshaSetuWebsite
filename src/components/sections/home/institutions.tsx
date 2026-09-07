@@ -17,7 +17,7 @@ export function InstitutionsSection() {
         <ul className="mx-auto mt-10 max-w-3xl space-y-3">
           {institutionsSection.points.map((point) => (
             <li key={point} className="flex items-start gap-3 text-mist/75">
-              <span className="mt-0.5 text-iris" aria-hidden>
+              <span className="mt-0.5 text-emerald" aria-hidden>
                 ✦
               </span>
               <span className="text-sm leading-relaxed">{point}</span>

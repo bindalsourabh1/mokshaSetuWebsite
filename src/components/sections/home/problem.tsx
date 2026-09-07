@@ -15,14 +15,14 @@ function StoryCard({
     <div
       className={
         tone === "planner"
-          ? "rounded-2xl border border-iris/25 bg-iris/[0.06] p-8"
+          ? "rounded-2xl border border-emerald/25 bg-emerald/[0.06] p-8"
           : "rounded-2xl border border-brand-red/30 bg-brand-red/[0.05] p-8"
       }
     >
       <p
         className={
           tone === "planner"
-            ? "text-xs font-semibold uppercase tracking-[0.2em] text-iris-soft"
+            ? "text-xs font-semibold uppercase tracking-[0.2em] text-emerald-soft"
             : "text-xs font-semibold uppercase tracking-[0.2em] text-brand-red"
         }
       >
@@ -41,7 +41,7 @@ export function ProblemSection() {
     <section className="relative py-24">
       <div className="mx-auto max-w-5xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-iris">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald">
             {problemSection.eyebrow}
           </p>
           <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-mist sm:text-4xl">
@@ -63,12 +63,12 @@ export function ProblemSection() {
           />
           <div
             aria-hidden
-            className="absolute left-1/2 top-1/2 hidden h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-iris/40 bg-graphite text-lg text-iris-soft md:flex"
+            className="absolute left-1/2 top-1/2 hidden h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-emerald/40 bg-graphite text-lg text-emerald-soft md:flex"
           >
             🪔
           </div>
         </div>
-        <p className="mx-auto mt-12 max-w-2xl text-center font-display text-xl leading-relaxed text-iris-soft sm:text-2xl">
+        <p className="mx-auto mt-12 max-w-2xl text-center font-display text-xl leading-relaxed text-emerald-soft sm:text-2xl">
           {problemSection.closing}
         </p>
       </div>

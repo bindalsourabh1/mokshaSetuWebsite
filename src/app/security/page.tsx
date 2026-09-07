@@ -29,7 +29,7 @@ export default function SecurityPage() {
                 key={pillar.title}
                 className={
                   pillar.highlight
-                    ? "rounded-2xl border border-iris/40 bg-iris/[0.07] p-8 shadow-[0_0_36px_rgba(139,124,246,0.15)]"
+                    ? "rounded-2xl border border-emerald/40 bg-emerald/[0.07] p-8 shadow-[0_0_36px_rgba(16,185,129,0.15)]"
                     : "rounded-2xl border border-white/10 bg-card/[0.03] p-8"
                 }
               >
@@ -58,7 +58,7 @@ export default function SecurityPage() {
             {indiaStack.map((chip) => (
               <span
                 key={chip}
-                className="rounded-full border border-iris/25 bg-iris/[0.08] px-4 py-2 text-sm text-iris-soft"
+                className="rounded-full border border-emerald/25 bg-emerald/[0.08] px-4 py-2 text-sm text-emerald-soft"
               >
                 {chip}
               </span>

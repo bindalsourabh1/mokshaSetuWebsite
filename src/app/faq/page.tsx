@@ -27,7 +27,7 @@ export default function FaqPage() {
             {contactLine}{" "}
             <a
               href={`mailto:${brand.email}`}
-              className="font-medium text-iris-soft transition-colors hover:text-iris"
+              className="font-medium text-emerald-soft transition-colors hover:text-emerald"
             >
               {brand.email}
             </a>

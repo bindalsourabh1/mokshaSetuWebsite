@@ -11,9 +11,9 @@ export function StatsSection() {
           {statsSection.items.map((stat) => (
             <div
               key={stat.value}
-              className="rounded-2xl border border-white/10 bg-card/[0.03] p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:border-iris/40 hover:shadow-[0_12px_40px_rgba(139,124,246,0.12)]"
+              className="rounded-2xl border border-white/10 bg-card/[0.03] p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:border-emerald/40 hover:shadow-[0_12px_40px_rgba(16,185,129,0.12)]"
             >
-              <div className="bg-gradient-to-b from-mist to-iris-soft bg-clip-text font-display text-4xl font-semibold text-transparent sm:text-5xl">
+              <div className="bg-gradient-to-b from-mist to-emerald-soft bg-clip-text font-display text-4xl font-semibold text-transparent sm:text-5xl">
                 {stat.value}
               </div>
               <p className="mt-3 text-sm leading-relaxed text-mist/70">

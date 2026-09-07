@@ -13,7 +13,7 @@ export function Navbar() {
   const cta = (
     <Link
       href={brand.appStoreUrl}
-      className="inline-flex h-9 items-center rounded-full bg-gradient-to-r from-iris to-fuchsia-400 px-4 text-sm font-semibold text-white transition-all hover:opacity-90"
+      className="inline-flex h-9 items-center rounded-full bg-gradient-to-r from-emerald to-teal-300 px-4 text-sm font-semibold text-graphite-deep transition-all hover:opacity-90"
     >
       Get the App
     </Link>

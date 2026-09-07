@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-graphite: #101014;
-  --color-graphite-deep: #0b0b0f;
-  --color-graphite-soft: #1a1a22;
-  --color-iris: #8b7cf6;
-  --color-iris-soft: #c4b8fb;
-  --color-mist: #f2f2f7;
-  --color-card: #f5f4ff;
-  --color-muted-ink: #8e8e9a;
+  --color-graphite: #0c1210;
+  --color-graphite-deep: #070b09;
+  --color-graphite-soft: #14201b;
+  --color-emerald: #10b981;
+  --color-emerald-soft: #6ee7b7;
+  --color-mist: #eff5f2;
+  --color-card: #e9f6ef;
+  --color-muted-ink: #8c9791;
   --color-brand-green: #34d399;
   --color-brand-red: #f87171;
 
@@ -54,14 +54,14 @@ body {
 }
 
 ::selection {
-  background: rgb(139 124 246 / 0.35);
+  background: rgb(16 185 129 / 0.35);
   color: var(--color-mist);
 }
 
 .bg-grid-graphite {
   background-image:
-    linear-gradient(to right, rgb(242 242 247 / 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(242 242 247 / 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgb(239 245 242 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(239 245 242 / 0.045) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 

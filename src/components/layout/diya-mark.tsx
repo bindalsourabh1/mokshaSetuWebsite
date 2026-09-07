@@ -15,8 +15,8 @@ export function DiyaMark({ className }: { className?: string }) {
     >
       <defs>
         <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#c4b8fb" />
-          <stop offset="100%" stopColor="#8b7cf6" />
+          <stop offset="0%" stopColor="#6ee7b7" />
+          <stop offset="100%" stopColor="#10b981" />
         </linearGradient>
       </defs>
       <path
@@ -25,11 +25,11 @@ export function DiyaMark({ className }: { className?: string }) {
       />
       <path
         d="M7 24 C7 30 13 34 20 34 C27 34 33 30 33 24 Z"
-        fill="#8b7cf6"
+        fill="#10b981"
       />
       <path
         d="M7 24 C9 26 14 27.5 20 27.5 C26 27.5 31 26 33 24"
-        stroke="#c4b8fb"
+        stroke="#6ee7b7"
         strokeOpacity="0.6"
         strokeWidth="1.2"
         fill="none"

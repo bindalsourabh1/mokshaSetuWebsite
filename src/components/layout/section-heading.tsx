@@ -20,7 +20,7 @@ export function SectionHeading({
       )}
     >
       {eyebrow && (
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-iris-soft">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-soft">
           {eyebrow}
         </p>
       )}
@@ -30,7 +30,7 @@ export function SectionHeading({
       <div
         aria-hidden
         className={cn(
-          "mt-5 h-px w-16 bg-gradient-to-r from-transparent via-iris to-transparent",
+          "mt-5 h-px w-16 bg-gradient-to-r from-transparent via-emerald to-transparent",
           align === "center" && "mx-auto"
         )}
       />

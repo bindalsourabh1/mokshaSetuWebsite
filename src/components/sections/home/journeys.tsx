@@ -16,7 +16,7 @@ export function JourneysSection() {
             <Link
               key={journey.title}
               href={journey.href}
-              className="group rounded-2xl border border-white/10 bg-card/[0.03] p-10 transition-all duration-300 hover:-translate-y-1 hover:border-iris/40 hover:bg-iris/[0.04] hover:shadow-[0_12px_40px_rgba(139,124,246,0.12)]"
+              className="group rounded-2xl border border-white/10 bg-card/[0.03] p-10 transition-all duration-300 hover:-translate-y-1 hover:border-emerald/40 hover:bg-emerald/[0.04] hover:shadow-[0_12px_40px_rgba(16,185,129,0.12)]"
             >
               <span className="text-4xl" aria-hidden>
                 {journey.emoji}
@@ -27,7 +27,7 @@ export function JourneysSection() {
               <p className="mt-3 leading-relaxed text-mist/65">
                 {journey.body}
               </p>
-              <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-iris-soft">
+              <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-emerald-soft">
                 Explore the journey
                 <span
                   aria-hidden

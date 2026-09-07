@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="relative border-t border-white/10 bg-graphite-deep">
       <div
         aria-hidden
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-iris/50 to-transparent"
+        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald/50 to-transparent"
       />
       <div className="mx-auto max-w-7xl px-6 py-16">
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
@@ -24,7 +24,7 @@ export function Footer() {
           </div>
           {footer.columns.map((column) => (
             <div key={column.title}>
-              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-iris">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald">
                 {column.title}
               </h3>
               <ul className="mt-4 space-y-3">
@@ -32,7 +32,7 @@ export function Footer() {
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="text-sm text-mist/65 transition-colors hover:text-iris-soft"
+                      className="text-sm text-mist/65 transition-colors hover:text-emerald-soft"
                     >
                       {link.label}
                     </Link>

@@ -1,5 +1,5 @@
 // Adapted from Aceternity UI (https://ui.aceternity.com/components/timeline) — free component,
-// re-tuned to the MokshaSetu iris-on-graphite palette.
+// re-tuned to the MokshaSetu emerald-on-graphite palette.
 
 "use client";
 
@@ -44,7 +44,7 @@ export const Timeline = ({
           >
             <div className="sticky top-40 z-40 flex max-w-xs self-start md:w-80">
               <div className="absolute left-3 flex h-10 w-10 items-center justify-center rounded-full bg-graphite">
-                <div className="h-4 w-4 rounded-full border border-iris-soft/50 bg-iris/80 p-2" />
+                <div className="h-4 w-4 rounded-full border border-emerald-soft/50 bg-emerald/80 p-2" />
               </div>
               <h3 className="hidden pl-20 font-display text-2xl font-semibold text-mist md:block">
                 {item.title}
@@ -65,11 +65,11 @@ export const Timeline = ({
 
         <div
           style={{ height: `${height}px` }}
-          className="absolute left-8 top-0 w-[2px] overflow-hidden bg-[linear-gradient(to_bottom,rgba(196,184,251,0.2),rgba(196,184,251,0.1),transparent)] [mask-image:linear-gradient(to_bottom,transparent,black,black,transparent)] md:left-8"
+          className="absolute left-8 top-0 w-[2px] overflow-hidden bg-[linear-gradient(to_bottom,rgba(110,231,183,0.2),rgba(110,231,183,0.1),transparent)] [mask-image:linear-gradient(to_bottom,transparent,black,black,transparent)] md:left-8"
         >
           <motion.div
             style={{ height: heightTransformPixel }}
-            className="absolute inset-x-0 top-0 w-[2px] rounded-full bg-gradient-to-t from-iris via-iris-soft to-transparent"
+            className="absolute inset-x-0 top-0 w-[2px] rounded-full bg-gradient-to-t from-emerald via-emerald-soft to-transparent"
           />
         </div>
       </div>

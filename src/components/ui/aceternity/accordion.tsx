@@ -32,7 +32,7 @@ export const Accordion = ({
               </span>
               <span
                 className={cn(
-                  "shrink-0 text-xl text-iris transition-transform duration-200",
+                  "shrink-0 text-xl text-emerald transition-transform duration-200",
                   isOpen && "rotate-45"
                 )}
                 aria-hidden
