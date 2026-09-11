@@ -1,11 +1,16 @@
 import Link from "next/link";
 import { SectionHeading } from "@/components/layout/section-heading";
-import { guardrail, securityPillars } from "@/lib/content";
+import { guardrail, indiaStack, securityPillars } from "@/lib/content";
 
 export function SecurityTeaser() {
   return (
     <section className="relative bg-graphite-deep py-24">
-      <div className="mx-auto max-w-6xl px-6">
+      <div aria-hidden className="pointer-events-none absolute inset-0 bg-noise opacity-[0.05]" />
+      <div
+        aria-hidden
+        className="absolute left-1/2 top-0 h-72 w-[46rem] -translate-x-1/2 rounded-full bg-emerald/[0.07] blur-[120px]"
+      />
+      <div className="relative mx-auto max-w-6xl px-6">
         <SectionHeading
           eyebrow="Security"
           title="Security that assumes nothing."
@@ -17,7 +22,7 @@ export function SecurityTeaser() {
               className={
                 pillar.highlight
                   ? "rounded-2xl border border-emerald/40 bg-emerald/[0.07] p-8 shadow-[0_0_36px_rgba(16,185,129,0.15)]"
-                  : "rounded-2xl border border-white/10 bg-card/[0.03] p-8"
+                  : "rounded-2xl border border-line bg-card/[0.03] p-8"
               }
             >
               <span className="text-3xl" aria-hidden>
@@ -32,6 +37,16 @@ export function SecurityTeaser() {
             </div>
           ))}
         </div>
+        <ul className="mt-10 flex flex-wrap items-center justify-center gap-2">
+          {indiaStack.map((item) => (
+            <li
+              key={item}
+              className="rounded-full border border-emerald/25 bg-emerald/[0.06] px-3.5 py-1.5 text-xs font-medium tracking-wide text-emerald-soft"
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
         <figure className="mx-auto mt-16 max-w-3xl text-center">
           <blockquote className="font-display text-2xl font-medium leading-snug text-emerald-soft sm:text-3xl">
             “{guardrail.quote}”

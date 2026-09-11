@@ -1,14 +1,59 @@
 @import "tailwindcss";
 
-@theme {
-  --color-graphite: #0c1210;
-  --color-graphite-deep: #070b09;
-  --color-graphite-soft: #14201b;
-  --color-emerald: #10b981;
-  --color-emerald-soft: #6ee7b7;
-  --color-mist: #eff5f2;
-  --color-card: #e9f6ef;
-  --color-muted-ink: #8c9791;
+:root {
+  --canvas: #0c1210;
+  --canvas-deep: #070b09;
+  --surface: #14201b;
+  --ink: #eff5f2;
+  --ink-muted: #8c9791;
+  --tint: #e9f6ef;
+  --accent: #10b981;
+  --accent-soft: #6ee7b7;
+  --accent-teal: #5eead4;
+  --chip-bg: #0c1210;
+  --chip-bg-top: #1c2d25;
+  --chip-text: #eff5f2;
+  --chip-border: #34d399;
+  --bridge-accent: #6ee7b7;
+  --bridge-struct: #10b981;
+  --line: rgb(255 255 255 / 0.09);
+  --grid-line: rgb(239 245 242 / 0.045);
+  color-scheme: dark;
+}
+
+html.light {
+  --canvas: #faf8f3;
+  --canvas-deep: #f1ece2;
+  --surface: #ffffff;
+  --ink: #142019;
+  --ink-muted: #5a6a5f;
+  --tint: #0f3d2c;
+  --accent: #059669;
+  --accent-soft: #047857;
+  --accent-teal: #0d9488;
+  --chip-bg: #0c2b1f;
+  --chip-bg-top: #16493a;
+  --chip-text: #f0f7f3;
+  --chip-border: #34d399;
+  --bridge-accent: #0d9488;
+  --bridge-struct: #059669;
+  --line: rgb(20 32 25 / 0.14);
+  --grid-line: rgb(20 32 25 / 0.07);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-graphite: var(--canvas);
+  --color-graphite-deep: var(--canvas-deep);
+  --color-graphite-soft: var(--surface);
+  --color-mist: var(--ink);
+  --color-muted-ink: var(--ink-muted);
+  --color-card: var(--tint);
+  --color-emerald: var(--accent);
+  --color-emerald-soft: var(--accent-soft);
+  --color-teal-accent: var(--accent-teal);
+  --color-line: var(--line);
+  --color-ink-contrast: #07211a;
   --color-brand-green: #34d399;
   --color-brand-red: #f87171;
 
@@ -20,6 +65,9 @@
   --animate-spotlight: spotlight 2s ease 0.75s 1 forwards;
   --animate-marquee: marquee var(--animation-duration, 40s) linear infinite;
   --animate-bridge-flow: bridge-flow 5s linear infinite;
+  --animate-chip-drift: chip-drift 7s ease-in-out infinite;
+  --animate-lock-pulse: lock-pulse 3s ease-in-out infinite;
+  --animate-ember-breathe: ember-breathe 4s ease-in-out infinite;
 
   @keyframes spotlight {
     0% {
@@ -46,6 +94,38 @@
       stroke-dashoffset: -220;
     }
   }
+
+  @keyframes chip-drift {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+
+  @keyframes lock-pulse {
+    0%,
+    100% {
+      opacity: 0.35;
+    }
+    50% {
+      opacity: 0.9;
+    }
+  }
+
+  @keyframes ember-breathe {
+    0%,
+    100% {
+      opacity: 0.55;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.12);
+    }
+  }
 }
 
 body {
@@ -60,9 +140,44 @@ body {
 
 .bg-grid-graphite {
   background-image:
-    linear-gradient(to right, rgb(239 245 242 / 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(239 245 242 / 0.045) 1px, transparent 1px);
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: 56px 56px;
+}
+
+html.light ::selection {
+  color: #faf8f3;
+}
+
+/*
+ * Light mode typography: opacity-based text (text-mist/70, /60) and base DM Sans
+ * read well on dark graphite but wash out on ivory. Bump weights + solidify here
+ * so no component classes need touching.
+ */
+html.light body {
+  font-weight: 500;
+}
+
+html.light ::selection {
+  background: rgb(5 150 105 / 0.3);
+}
+
+html.light h1,
+html.light h2,
+html.light h3 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+html.light p,
+html.light li,
+html.light span {
+  text-rendering: optimizeLegibility;
+}
+
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
 }
 
 

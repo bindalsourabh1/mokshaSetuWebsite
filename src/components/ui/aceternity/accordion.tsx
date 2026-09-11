@@ -16,7 +16,7 @@ export const Accordion = ({
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <div className={cn("divide-y divide-white/10", className)}>
+    <div className={cn("divide-y divide-line", className)}>
       {items.map((item, i) => {
         const isOpen = open === i;
         return (

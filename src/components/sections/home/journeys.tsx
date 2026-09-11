@@ -16,7 +16,7 @@ export function JourneysSection() {
             <Link
               key={journey.title}
               href={journey.href}
-              className="group rounded-2xl border border-white/10 bg-card/[0.03] p-10 transition-all duration-300 hover:-translate-y-1 hover:border-emerald/40 hover:bg-emerald/[0.04] hover:shadow-[0_12px_40px_rgba(16,185,129,0.12)]"
+              className="group rounded-2xl border border-line bg-card/[0.03] p-10 transition-all duration-300 hover:-translate-y-1 hover:border-emerald/40 hover:bg-emerald/[0.04] hover:shadow-[0_12px_40px_rgba(16,185,129,0.12)]"
             >
               <span className="text-4xl" aria-hidden>
                 {journey.emoji}

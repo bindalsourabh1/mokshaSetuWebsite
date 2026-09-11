@@ -30,7 +30,7 @@ export default function SecurityPage() {
                 className={
                   pillar.highlight
                     ? "rounded-2xl border border-emerald/40 bg-emerald/[0.07] p-8 shadow-[0_0_36px_rgba(16,185,129,0.15)]"
-                    : "rounded-2xl border border-white/10 bg-card/[0.03] p-8"
+                    : "rounded-2xl border border-line bg-card/[0.03] p-8"
                 }
               >
                 <span className="text-3xl" aria-hidden>
@@ -48,7 +48,7 @@ export default function SecurityPage() {
         </div>
       </section>
 
-      <section className="border-t border-white/5 bg-graphite-deep py-20">
+      <section className="border-t border-line/60 bg-graphite-deep py-20">
         <div className="mx-auto max-w-5xl px-6 text-center">
           <SectionHeading
             eyebrow="The stack"

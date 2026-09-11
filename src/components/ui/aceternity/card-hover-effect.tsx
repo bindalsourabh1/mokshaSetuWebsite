@@ -46,7 +46,7 @@ export const HoverEffect = ({
               />
             )}
           </AnimatePresence>
-          <div className="relative z-20 h-full w-full overflow-hidden rounded-2xl border border-white/10 bg-card/[0.03] p-6 transition-all duration-300 group-hover:border-emerald/30">
+          <div className="relative z-20 h-full w-full overflow-hidden rounded-2xl border border-line bg-card/[0.03] p-6 transition-all duration-300 group-hover:border-emerald/30">
             <h3 className="font-display text-lg font-semibold text-emerald-soft">
               {item.title}
             </h3>

@@ -26,8 +26,12 @@ export const hero = {
   headlineStart: "You saved for them all your life.",
   headlineEmphasis: "Don't let the money get lost after you.",
   sub: "MokshaSetu fetches every account, policy and nomination straight from your institutions — so your family never has to chase what you left behind.",
-  primaryCta: { label: "Get the App", href: brand.appStoreUrl },
   secondaryCta: { label: "See how it works", href: "/how-it-works" },
+  verifyChips: [
+    { icon: "✓", label: "Fetched from institutions" },
+    { icon: "✓", label: "Verified on the India Stack" },
+    { icon: "🔒", label: "Sealed until death is verified" },
+  ],
   trustBadges: [
     {
       icon: "🔐",
@@ -42,7 +46,7 @@ export const hero = {
     {
       icon: "🏦",
       title: "We never touch your money",
-      body: "Institutions credit your family directly, by name.",
+      body: "MokshaSetu informs your verified nominees — the institutions themselves hold the money.",
     },
   ],
 };
@@ -83,7 +87,7 @@ export const problemSection = {
     body: "When he passed, they spent two years finding accounts, writing letters and visiting branches — and still lost ₹14 lakh to the chaos.",
   },
   closing:
-    "MokshaSetu closes that loop. Prepare once on one end — claim with dignity on the other.",
+    "MokshaSetu closes that loop. Prepare once on one end — your family finds clarity on the other.",
 };
 
 export const fetchedSection = {
@@ -105,7 +109,7 @@ export const fetchedSection = {
     },
     {
       title: "Add nominees the right way",
-      body: "Tie-up institutions let you add nominees in-app. For everyone else, we take you straight to your institution's official website.",
+      body: "Tie-up institutions let you add nominees in-app. For everyone else, we take you straight to your institution's official website. Nominees are informed they've been added — but they see nothing until death is verified.",
       emoji: "🔗",
       className: "",
     },
@@ -117,7 +121,7 @@ export const fetchedSection = {
     },
     {
       title: "Your family's side",
-      body: "After verification, your nominee sees only their share — and claims it with one tap.",
+      body: "After death is verified, your nominee is guided to the right information — what was left for them and where it lives.",
       emoji: "🕊️",
       className: "",
     },
@@ -136,7 +140,7 @@ export const journeysSection = {
   nominee: {
     emoji: "🕊️",
     title: "I've lost someone",
-    body: "Verify who you are, see only your share, and claim what was left for you.",
+    body: "Verify who you are, and get clear, verified information about what was left for you.",
     href: "/how-it-works",
   },
 };
@@ -231,10 +235,10 @@ export const guardrail = {
 export const institutionsSection = {
   eyebrow: "For institutions",
   heading: "Unclaimed assets are your liability too.",
-  body: "Every unclaimed deposit and policy is money your institution holds without an owner. Tie up with MokshaSetu to surface nominations early — or receive verified claim packets with everything your team needs to settle.",
+  body: "Every unclaimed deposit and policy is money your institution holds without an owner. Tie up with MokshaSetu to surface nominations early — so families always know what exists and who it belongs to.",
   points: [
     "Nominee tie-ups — accept in-app nominee updates on your behalf",
-    "Verified claim packets — identity, death record and nomination in one place",
+    "Verified records — identity, death record and nomination confirmed before anything is shown",
     "Respectful redirects — users we can't serve in-app go straight to your official website",
   ],
   cta: {
@@ -288,8 +292,8 @@ export const faqItems = [
     a: "That gap is exactly what MokshaSetu exists to close — no-nominee accounts are flagged in red so the planner can fix them today. For money that already slipped through, dormant deposits are traced via UDGAM, and unclaimed funds route to the DEA Fund, from which families can still claim.",
   },
   {
-    q: "What does a nominee need to make a claim?",
-    a: "Their own Aadhaar — never the deceased person's credentials — the death certificate details, and a registry verification. After that, they see only their entitlements and can claim with one tap, per asset or all at once.",
+    q: "What does a nominee get from MokshaSetu?",
+    a: "Clear, verified information: their own Aadhaar — never the deceased person's credentials — the death certificate details and a registry verification unlock everything that was left for them, in one place, with the nominations institutions already hold on file.",
   },
   {
     q: "What is the DPDP Act §14 trustee rule?",
@@ -308,8 +312,8 @@ export const faqItems = [
 export const howItWorksPage = {
   header: {
     eyebrow: "How it works",
-    title: "Prepare once. Claim with dignity.",
-    sub: "Two journeys, one bridge — the planner sets everything up on one end; the family claims it on the other.",
+    title: "Prepare once. Leave nothing to chance.",
+    sub: "Two journeys, one bridge — the planner sets everything up on one end; the nominee gets clear, verified information on the other.",
   },
   plannerJourney: {
     emoji: "🌱",
@@ -377,25 +381,20 @@ export const howItWorksPage = {
           "You see only your share: monetary assets, property papers and digital accounts.",
       },
       {
-        title: "One-tap claim",
+        title: "Verified information, in one place",
         content:
-          "Behind a confirmation sheet, a verified claim packet goes to each institution — your identity, the state's death record, the nomination on file.",
-      },
-      {
-        title: "The institution credits you",
-        content:
-          "“HDFC Bank credited ₹4,82,650 to your account” — the institution pays, directly, with a reference number. Money never passes through MokshaSetu.",
+          "Every asset left for you — what it is, where it lives and the nomination on file — verified against institution records, so you never have to guess or chase.",
       },
     ],
   },
   behindTheScenes: {
     title: "What happens behind the scenes",
-    intro: "A claim never moves money. It moves proof.",
+    intro: "A nominee never gets assumptions. They get proof.",
     items: [
       "Verified identity — your Aadhaar eKYC, never the deceased's credentials",
       "Verified death record — the state registry's confirmation",
       "Nomination on file — what the institution itself holds",
-      "A verified claim packet — sent to the institution, never to us",
+      "One clear picture — every entitlement, verified and in one place",
     ],
   },
 };
@@ -420,7 +419,6 @@ export const faqPage = {
 export const finalCta = {
   heading: "One lifetime of saving. One bridge to carry it home.",
   body: "Set up once, today — so your family never has to chase what you left behind.",
-  primary: { label: "Get the App", href: brand.appStoreUrl },
 };
 
 export const footer = {
@@ -432,7 +430,6 @@ export const footer = {
         { label: "How it works", href: "/how-it-works" },
         { label: "Security", href: "/security" },
         { label: "FAQ", href: "/faq" },
-        { label: "Get the App", href: brand.appStoreUrl },
       ],
     },
     {

@@ -32,7 +32,7 @@ export default function HowItWorksPage() {
         </div>
       </section>
 
-      <section className="border-t border-white/5 bg-graphite-deep py-20">
+      <section className="border-t border-line/60 bg-graphite-deep py-20">
         <SectionHeading
           eyebrow={nomineeJourney.emoji + " " + nomineeJourney.title}
           title="Claim what was left for you"
@@ -55,7 +55,7 @@ export default function HowItWorksPage() {
             {behindTheScenes.items.map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 rounded-xl border border-white/10 bg-card/[0.03] p-5"
+                className="flex items-start gap-3 rounded-xl border border-line bg-card/[0.03] p-5"
               >
                 <span className="mt-0.5 text-emerald" aria-hidden>
                   ✦

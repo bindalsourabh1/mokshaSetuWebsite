@@ -14,7 +14,7 @@ export function PageHeader({
   return (
     <header
       className={cn(
-        "relative overflow-hidden border-b border-white/5 pb-16 pt-36 md:pt-44",
+        "relative overflow-hidden border-b border-line/60 pb-16 pt-36 md:pt-44",
         className
       )}
     >
