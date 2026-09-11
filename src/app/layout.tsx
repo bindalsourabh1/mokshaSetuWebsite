@@ -45,7 +45,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${sora.variable} ${dmSans.variable} h-full scroll-smooth antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{var t=localStorage.getItem('mokshasetu-theme');var l=t?t==='light':window.matchMedia('(prefers-color-scheme: light)').matches;if(l)document.documentElement.classList.add('light')}catch(e){}})()",
+          }}
+        />
+      </head>
       <body className="flex min-h-full flex-col bg-graphite font-sans text-mist">
         <Navbar />
         <main className="flex-1">{children}</main>

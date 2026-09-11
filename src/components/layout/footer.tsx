@@ -4,7 +4,7 @@ import { DiyaMark } from "./diya-mark";
 
 export function Footer() {
   return (
-    <footer className="relative border-t border-white/10 bg-graphite-deep">
+    <footer className="relative border-t border-line bg-graphite-deep">
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald/50 to-transparent"
@@ -42,7 +42,7 @@ export function Footer() {
             </div>
           ))}
         </div>
-        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row">
+        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-line pt-6 sm:flex-row">
           <p className="text-xs text-mist/45">{footer.legal}</p>
           <p className="text-xs text-mist/45">{brand.context}</p>
         </div>

@@ -5,7 +5,7 @@ import { fetchedSection } from "@/lib/content";
 
 function TileHeader({ emoji }: { emoji: string }) {
   return (
-    <div className="relative flex h-32 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-emerald/20 via-graphite-deep to-graphite">
+    <div className="relative flex h-32 items-center justify-center overflow-hidden rounded-xl border border-line bg-gradient-to-br from-emerald/20 via-graphite-deep to-graphite">
       <div className="absolute inset-0 bg-grid-graphite opacity-40" />
       <div
         aria-hidden

@@ -11,7 +11,7 @@ export function FaqTeaser() {
           {faqItems.slice(0, 3).map((item) => (
             <div
               key={item.q}
-              className="rounded-2xl border border-white/10 bg-card/[0.03] p-6"
+              className="rounded-2xl border border-line bg-card/[0.03] p-6"
             >
               <h3 className="font-display text-lg font-semibold text-mist">
                 {item.q}

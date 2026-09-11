@@ -41,7 +41,7 @@ export const InfiniteMovingCards = ({
         {duplicated.map((item, idx) => (
           <li
             key={`${item}-${idx}`}
-            className="relative w-[220px] max-w-full shrink-0 rounded-2xl border border-white/10 bg-card/[0.04] px-6 py-4 md:w-[300px]"
+            className="relative w-[220px] max-w-full shrink-0 rounded-2xl border border-line bg-card/[0.04] px-6 py-4 md:w-[300px]"
           >
             <span className="text-sm font-medium text-mist/80">{item}</span>
           </li>
