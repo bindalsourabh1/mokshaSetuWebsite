@@ -10,7 +10,8 @@ One person saves for their family their whole life. After they're gone, that sam
 
 - **Fetched, not typed** — assets and existing nominations come straight from institutions via the Account Aggregator framework; no-nominee accounts are flagged in red; adding a nominee happens via institution tie-ups or a redirect to the institution's own website.
 - **Two journeys, one bridge** — the planner sets everything up once; the nominee claims with dignity after verification.
-- **We verify; we never move money or take title** — a claim sends a verified claim packet to the institution, and the institution credits the family directly.
+- **The will route** — a remote lawyer helps you draft a will (Indian Succession Act 1925: non-Muslims may bequeath 100% of self-acquired, non-ancestral property); you sign it with two witnesses and post the original to us — we store it in a sealed vault and hand it to the person named after death is verified.
+- **We verify; we never move money or take title** — the verified nominee is informed and sees one clear, verified picture of every asset left for them; the institution holds the money and deals with the family directly.
 
 ## Stack
 
@@ -36,7 +37,7 @@ npm run build   # production build (must pass)
 
 ```
 src/
-├── app/                     # routes: /, /how-it-works, /security, /faq
+├── app/                     # routes: /, /how-it-works, /will, /security, /faq
 ├── components/
 │   ├── layout/              # navbar, footer, page header, CTAs, diya mark
 │   ├── sections/home/       # one file per home-page section

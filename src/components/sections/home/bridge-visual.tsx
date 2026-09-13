@@ -1,7 +1,7 @@
 // The hero visual — a glowing emerald bridge connecting "You" (the saver) and
 // "Your family" (the ones the savings are for). Asset chips ride the arc
-// (fetched, not typed); the family end is a sealed vault until death is
-// verified. Colours are theme-aware via the --bridge-* / --chip-* tokens.
+// (fetched, not typed); the family end carries a heart — what all of it was
+// for. Colours are theme-aware via the --bridge-* / --chip-* tokens.
 
 import { cn } from "@/lib/utils";
 
@@ -19,7 +19,7 @@ export function BridgeVisual({ className }: { className?: string }) {
       xmlns="http://www.w3.org/2000/svg"
       className={cn("w-full max-w-2xl", className)}
       role="img"
-      aria-label="A glowing bridge carrying verified assets from you to your family, sealed until death is verified"
+      aria-label="A glowing bridge carrying verified assets from you to your family"
     >
       <defs>
         <linearGradient id="bridge-arc" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
@@ -66,9 +66,10 @@ export function BridgeVisual({ className }: { className?: string }) {
 
       <g>
         <circle cx="540" cy="170" r="14" className="animate-lock-pulse fill-[var(--bridge-accent)]" fillOpacity="0.2" />
-        <rect x="526" y="158" width="28" height="24" rx="5" className="fill-[var(--chip-bg)] stroke-[var(--bridge-accent)]" strokeWidth="2" />
-        <path d="M532 158 v-6 a8 8 0 0 1 16 0 v6" className="stroke-[var(--bridge-accent)]" strokeWidth="2" fill="none" />
-        <circle cx="540" cy="170" r="2.5" className="fill-[var(--bridge-accent)]" />
+        <path
+          d="M540 179 C532 173.5 528 169.5 528 165.5 C528 161.5 531.2 159 534.4 159 C536.8 159 539 160.4 540 162.4 C541 160.4 543.2 159 545.6 159 C548.8 159 552 161.5 552 165.5 C552 169.5 548 173.5 540 179 Z"
+          className="fill-[var(--bridge-accent)]"
+        />
       </g>
 
       {chips.map((chip) => (

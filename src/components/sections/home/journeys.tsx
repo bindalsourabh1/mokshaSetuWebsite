@@ -28,7 +28,7 @@ export function JourneysSection() {
                 {journey.body}
               </p>
               <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-emerald-soft">
-                Explore the journey
+                {journey.ctaLabel}
                 <span
                   aria-hidden
                   className="transition-transform duration-200 group-hover:translate-x-1"

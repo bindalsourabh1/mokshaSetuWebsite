@@ -4,7 +4,7 @@ import { guardrail, indiaStack, securityPillars } from "@/lib/content";
 
 export function SecurityTeaser() {
   return (
-    <section className="relative bg-graphite-deep py-24">
+    <section className="relative overflow-hidden bg-graphite-deep py-24">
       <div aria-hidden className="pointer-events-none absolute inset-0 bg-noise opacity-[0.05]" />
       <div
         aria-hidden

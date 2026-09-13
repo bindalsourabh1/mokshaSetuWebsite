@@ -17,7 +17,7 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: `${brand.name} — ${brand.tagline}`,
+    default: `${brand.name}: ${brand.tagline}`,
     template: `%s · ${brand.name}`,
   },
   description: hero.sub,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "DPDP Act",
   ],
   openGraph: {
-    title: `${brand.name} — ${brand.tagline}`,
+    title: `${brand.name}: ${brand.tagline}`,
     description: hero.sub,
     siteName: brand.name,
     type: "website",

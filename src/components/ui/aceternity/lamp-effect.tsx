@@ -20,18 +20,18 @@ export const LampContainer = ({
         className
       )}
     >
-      <div className="relative flex w-full flex-1 scale-y-125 items-center justify-center">
+      <div className="relative flex w-full flex-1 scale-y-125 items-center justify-center [mask-image:radial-gradient(ellipse_75%_85%_at_50%_0%,black_35%,transparent_95%)]">
         <motion.div
-          initial={{ opacity: 0.4, width: "12rem" }}
-          whileInView={{ opacity: 1, width: "26rem" }}
+          initial={{ opacity: 0.3, width: "12rem" }}
+          whileInView={{ opacity: 0.8, width: "26rem" }}
           transition={{ delay: 0.3, duration: 0.8, ease: "easeInOut" }}
-          className="absolute top-0 right-1/2 h-56 w-[30rem] [background:conic-gradient(from_70deg_at_center_top,transparent,rgba(16,185,129,0.5),rgba(16,185,129,0)_70%)]"
+          className="absolute top-0 right-1/2 h-56 w-[30rem] [background:conic-gradient(from_70deg_at_center_top,transparent,rgba(16,185,129,0.45),rgba(16,185,129,0)_70%)]"
         />
         <motion.div
-          initial={{ opacity: 0.4, width: "12rem" }}
-          whileInView={{ opacity: 1, width: "26rem" }}
+          initial={{ opacity: 0.3, width: "12rem" }}
+          whileInView={{ opacity: 0.8, width: "26rem" }}
           transition={{ delay: 0.3, duration: 0.8, ease: "easeInOut" }}
-          className="absolute top-0 left-1/2 h-56 w-[30rem] [background:conic-gradient(from_290deg_at_center_top,rgba(16,185,129,0)_0%,rgba(110,231,183,0.5),transparent)]"
+          className="absolute top-0 left-1/2 h-56 w-[30rem] [background:conic-gradient(from_290deg_at_center_top,rgba(16,185,129,0)_0%,rgba(110,231,183,0.45),transparent)]"
         />
         <motion.div
           initial={{ opacity: 0.4 }}

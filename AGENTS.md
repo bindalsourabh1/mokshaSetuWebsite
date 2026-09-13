@@ -32,8 +32,9 @@ The site is inspired by nexheir.com's narrative structure, with one core differe
 ## Page scope (v1 — only build what is listed)
 
 - `/` — hero → unclaimed-wealth stats → "two ends of one bridge" problem story → "Fetched, not typed" bento → two-journeys teaser → asset-coverage grid → security teaser → for-institutions → FAQ teaser → final CTA.
-- `/how-it-works` — planner journey timeline (Aadhaar login → discovery → assets & nominations → add nominees → digital vault → nominees → last wishes), nominee journey timeline (Aadhaar login → death certificate → registry check → entitlements → one-tap claim → institution credits you), behind-the-scenes (verified claim packet).
+- `/how-it-works` — planner journey timeline (Aadhaar login → discovery → assets & nominations → add nominees → digital vault → nominees → last wishes), nominee journey timeline (Aadhaar login → death certificate → registry check → entitlements → verified information in one place), behind-the-scenes (what a verified nominee sees). The nominee is informed only — MokshaSetu offers no settlement or claim processing.
 - `/security` — five pillars, **end-to-end encryption first**, then India Stack verification, "we verify; we never move money", DPDP §14 trustee-not-owner, no-credentials rule; India Stack chips; guardrail banner.
+- `/will` — lawyer-assisted will route: remote lawyer consultation → print & sign with two witnesses (ISA §63) → post the original to MokshaSetu → sealed vault storage → released to the named person after death is verified. Legal-clarity cards: Indian Succession Act 1925 (non-Muslims may bequeath 100% of self-acquired, non-ancestral property) vs Muslim personal law (1/3 rule). Framed as document storage and delivery only — we never move money or take title.
 - `/faq` — full accordion from `faqItems` + contact mailto.
 
 ## Tech stack rules
