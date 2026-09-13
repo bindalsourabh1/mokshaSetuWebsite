@@ -3,6 +3,7 @@ import { StatsSection } from "@/components/sections/home/stats";
 import { ProblemSection } from "@/components/sections/home/problem";
 import { FetchedSection } from "@/components/sections/home/fetched";
 import { JourneysSection } from "@/components/sections/home/journeys";
+import { WillTeaser } from "@/components/sections/home/will-teaser";
 import { CoverageSection } from "@/components/sections/home/coverage";
 import { SecurityTeaser } from "@/components/sections/home/security-teaser";
 import { InstitutionsSection } from "@/components/sections/home/institutions";
@@ -17,6 +18,7 @@ export default function HomePage() {
       <ProblemSection />
       <FetchedSection />
       <JourneysSection />
+      <WillTeaser />
       <CoverageSection />
       <SecurityTeaser />
       <InstitutionsSection />

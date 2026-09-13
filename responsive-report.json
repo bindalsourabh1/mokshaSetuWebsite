@@ -1,0 +1,128 @@
+[
+  {
+    "route": "/",
+    "viewport": "375",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx",
+      "SPAN:10pxpx",
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 375,
+    "clientWidth": 375
+  },
+  {
+    "route": "/how-it-works",
+    "viewport": "375",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 375,
+    "clientWidth": 375
+  },
+  {
+    "route": "/will",
+    "viewport": "375",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 375,
+    "clientWidth": 375
+  },
+  {
+    "route": "/security",
+    "viewport": "375",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 375,
+    "clientWidth": 375
+  },
+  {
+    "route": "/faq",
+    "viewport": "375",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 375,
+    "clientWidth": 375
+  },
+  {
+    "route": "/",
+    "viewport": "1440",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx",
+      "SPAN:10pxpx",
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "route": "/how-it-works",
+    "viewport": "1440",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "route": "/will",
+    "viewport": "1440",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "route": "/security",
+    "viewport": "1440",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "route": "/faq",
+    "viewport": "1440",
+    "hasHScroll": false,
+    "overflowers": [],
+    "tinyText": [
+      "SPAN:10pxpx",
+      "SPAN:10pxpx"
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  }
+]
