@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/layout/page-header";
 import { SectionHeading } from "@/components/layout/section-heading";
+import { ThemedImage } from "@/components/layout/themed-image";
 import { Timeline } from "@/components/ui/aceternity/timeline";
 import { FinalCta } from "@/components/sections/home/final-cta";
 import { willPage } from "@/lib/content";
@@ -21,6 +22,17 @@ export default function WillPage() {
       <section className="py-20">
         <div className="mx-auto max-w-4xl px-6">
           <SectionHeading eyebrow={legalClarity.eyebrow} title={legalClarity.heading} />
+          <div className="relative mx-auto mt-10 max-w-3xl overflow-hidden rounded-2xl border border-line">
+            <ThemedImage
+              image={willPage.consultImage}
+              className="aspect-[16/9]"
+              imageClassName="brightness-95 light:brightness-100"
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+            />
+          </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {legalClarity.cards.map((card) => (
               <article
@@ -58,8 +70,8 @@ export default function WillPage() {
       <section className="py-20">
         <div className="mx-auto max-w-5xl px-6">
           <SectionHeading
-            eyebrow="Safety of the original"
-            title="A physical document, held to digital standards"
+            eyebrow="Why a location record"
+            title="The will stays with you. Its whereabouts never get lost."
           />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {safetyCards.map((card) => (

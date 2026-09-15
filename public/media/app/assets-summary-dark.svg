@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <rect width="720" height="520" rx="24" fill="#0f1a16"/>
+  <rect x="0.5" y="0.5" width="719" height="519" rx="23.5" fill="none" stroke="#10b981" stroke-opacity="0.22"/>
+  <text x="36" y="56" font-family="system-ui, sans-serif" font-size="17" font-weight="600" fill="#eff5f2">MokshaSetu</text>
+  <text x="36" y="78" font-family="system-ui, sans-serif" font-size="12" fill="#8c9791">Fetched accounts</text>
+  <rect x="556" y="36" width="128" height="28" rx="14" fill="#10b981" fill-opacity="0.14" stroke="#6ee7b7" stroke-opacity="0.5"/>
+  <text x="620" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6ee7b7">Consent active</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="36" y="104" width="648" height="66" rx="12" fill="#14201b"/>
+    <circle cx="68" cy="137" r="12" fill="#10b981" fill-opacity="0.18"/>
+    <text x="96" y="132" font-size="13" fill="#eff5f2">Savings account</text>
+    <text x="96" y="150" font-size="11" fill="#8c9791">•••• 4821</text>
+    <text x="652" y="142" text-anchor="end" font-size="13" fill="#eff5f2">₹ ••••••</text>
+    <rect x="36" y="178" width="648" height="66" rx="12" fill="#14201b"/>
+    <circle cx="68" cy="211" r="12" fill="#10b981" fill-opacity="0.18"/>
+    <text x="96" y="206" font-size="13" fill="#eff5f2">Life insurance policy</text>
+    <text x="96" y="224" font-size="11" fill="#8c9791">•••• 7390</text>
+    <text x="652" y="216" text-anchor="end" font-size="13" fill="#eff5f2">₹ ••••••</text>
+    <rect x="36" y="252" width="648" height="72" rx="12" fill="#14201b"/>
+    <circle cx="68" cy="288" r="12" fill="#f87171" fill-opacity="0.18"/>
+    <text x="96" y="283" font-size="13" fill="#eff5f2">Demat account</text>
+    <text x="96" y="301" font-size="11" fill="#8c9791">•••• 1156</text>
+    <rect x="452" y="274" width="104" height="26" rx="13" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.55"/>
+    <text x="504" y="291" text-anchor="middle" font-size="11" fill="#f87171">No nominee</text>
+    <text x="652" y="293" text-anchor="end" font-size="13" fill="#eff5f2">₹ ••••••</text>
+    <rect x="36" y="332" width="648" height="66" rx="12" fill="#14201b" fill-opacity="0.5"/>
+    <text x="60" y="360" font-size="12" fill="#8c9791">PPF · EPFO · Mutual funds — fetching…</text>
+    <text x="60" y="380" font-size="11" fill="#8c9791">Nominee •••••</text>
+    <rect x="36" y="424" width="648" height="60" rx="14" fill="#10b981" fill-opacity="0.12" stroke="#6ee7b7" stroke-opacity="0.45"/>
+    <circle cx="68" cy="454" r="10" fill="#10b981" fill-opacity="0.2"/>
+    <text x="68" y="458" text-anchor="middle" font-size="11" fill="#6ee7b7">✓</text>
+    <text x="90" y="450" font-size="12" font-weight="600" fill="#eff5f2">Verified on the India Stack</text>
+    <text x="90" y="468" font-size="10" fill="#8c9791">We verify; we never move money.</text>
+  </g>
+</svg>

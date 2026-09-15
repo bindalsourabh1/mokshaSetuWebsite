@@ -1,12 +1,13 @@
 import { Spotlight } from "@/components/ui/aceternity/spotlight";
 import { TextGenerateEffect } from "@/components/ui/aceternity/text-generate-effect";
 import { AppStoreBadges, SecondaryCta } from "@/components/layout/cta-buttons";
+import { ThemedImage } from "@/components/layout/themed-image";
 import { hero } from "@/lib/content";
 import { BridgeVisual } from "./bridge-visual";
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden pb-20 pt-36 md:pt-44">
+    <section className="relative overflow-hidden pb-28 pt-36 md:pt-44">
       <Spotlight
         className="-top-40 left-0 md:-top-20 md:left-60"
         fill="rgba(16,185,129,0.22)"
@@ -54,7 +55,27 @@ export function HeroSection() {
             </li>
           ))}
         </ul>
-        <div className="mx-auto mt-10 grid max-w-4xl gap-4 text-left sm:grid-cols-3">
+        <div className="relative mx-auto mt-12 max-w-4xl">
+          <div className="relative overflow-hidden rounded-3xl border border-line">
+            <ThemedImage
+              image={hero.showcase.photo}
+              priority
+              sizes="(min-width: 1024px) 896px, 100vw"
+              className="aspect-[16/10]"
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/15 to-transparent"
+            />
+          </div>
+          <ThemedImage
+            image={hero.showcase.panel}
+            sizes="(min-width: 768px) 320px, 60vw"
+            className="absolute -bottom-6 right-2 w-[46%] max-w-[320px] rounded-2xl border border-line bg-graphite-deep shadow-[0_18px_60px_rgba(16,185,129,0.18)] md:-bottom-10 md:right-6"
+            imageClassName="object-contain"
+          />
+        </div>
+        <div className="mx-auto mt-16 grid max-w-4xl gap-4 text-left sm:grid-cols-3">
           {hero.trustBadges.map((badge) => (
             <div
               key={badge.title}

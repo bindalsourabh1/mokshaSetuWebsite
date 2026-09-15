@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/layout/page-header";
+import { ThemedImage } from "@/components/layout/themed-image";
 import { Timeline } from "@/components/ui/aceternity/timeline";
 import { FinalCta } from "@/components/sections/home/final-cta";
 import { SectionHeading } from "@/components/layout/section-heading";
@@ -32,6 +33,17 @@ export default function HowItWorksPage() {
             {header.motivation.sub}
           </figcaption>
         </figure>
+        <div className="relative mx-auto mt-10 max-w-3xl overflow-hidden rounded-2xl border border-line px-0">
+          <ThemedImage
+            image={header.image}
+            className="aspect-[16/9]"
+            imageClassName="brightness-95 light:brightness-100"
+          />
+          <div
+            aria-hidden
+            className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+          />
+        </div>
       </section>
 
       <section className="py-20">
