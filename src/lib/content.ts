@@ -2,6 +2,14 @@
 // Components render this data — no strings are hardcoded in components.
 // Brand rule: the product is MokshaSetu. Never write "Virasat" anywhere.
 
+export type SiteImage = {
+  src: string;
+  srcLight?: string;
+  alt: string;
+  width: number;
+  height: number;
+};
+
 export const brand = {
   name: "MokshaSetu",
   tagline: "The bridge between what you built and who you built it for.",
@@ -50,6 +58,21 @@ export const hero = {
       body: "MokshaSetu informs your verified nominees, the institutions themselves hold the money.",
     },
   ],
+  showcase: {
+    photo: {
+      src: "/media/hero/family-evening.jpg",
+      alt: "Three generations of a family standing together in the doorway of their home.",
+      width: 1600,
+      height: 1000,
+    },
+    panel: {
+      src: "/media/app/assets-summary-dark.svg",
+      srcLight: "/media/app/assets-summary-light.svg",
+      alt: "The MokshaSetu app listing fetched accounts, with one account flagged as having no nominee.",
+      width: 720,
+      height: 520,
+    },
+  },
 };
 
 export const statsSection = {
@@ -81,11 +104,23 @@ export const problemSection = {
     role: "The one who saved",
     title: "Thirty years of building",
     body: "He saved for thirty years: bank accounts, PPF, LIC, demat. Every rupee set aside for his family, in accounts they never saw.",
+    image: {
+      src: "/media/story/the-saver.jpg",
+      alt: "An older man at a wooden table, his hand resting on a pile of printed documents.",
+      width: 1200,
+      height: 900,
+    },
   },
   familyCard: {
     role: "The ones he saved it for",
     title: "Two years of chasing",
     body: "When he passed, they spent two years finding accounts, writing letters and visiting branches, and still lost ₹14 lakh to the chaos.",
+    image: {
+      src: "/media/story/the-family.jpg",
+      alt: "A couple at their dining table working through paperwork with a notebook and laptop.",
+      width: 1200,
+      height: 900,
+    },
   },
   closing:
     "MokshaSetu closes that loop. Prepare once on one end, your family finds clarity on the other.",
@@ -101,30 +136,65 @@ export const fetchedSection = {
       body: "Via the Account Aggregator framework, your bank, demat, PPF and insurance accounts appear in one place, fetched with your explicit consent, never typed by hand.",
       emoji: "🔍",
       className: "md:col-span-2",
+      image: {
+        src: "/media/app/discovery-dark.svg",
+        srcLight: "/media/app/discovery-light.svg",
+        alt: "A list of fetched accounts with masked balances and a consent-active badge.",
+        width: 960,
+        height: 380,
+      },
     },
     {
       title: "See real nominations",
       body: "See the nominees each institution already holds on file. Accounts with no nominee are flagged in red.",
       emoji: "📋",
       className: "",
+      image: {
+        src: "/media/app/nominations-dark.svg",
+        srcLight: "/media/app/nominations-light.svg",
+        alt: "Nominee records held by institutions, with one account flagged as having no nominee.",
+        width: 480,
+        height: 320,
+      },
     },
     {
       title: "Add nominees the right way",
       body: "Tie-up institutions let you add nominees in-app. For everyone else, we take you straight to your institution's official website. Nominees are informed they've been added, but they see nothing until death is verified.",
       emoji: "🔗",
       className: "",
+      image: {
+        src: "/media/app/add-nominee-dark.svg",
+        srcLight: "/media/app/add-nominee-light.svg",
+        alt: "Two options for adding a nominee: in-app where a tie-up exists, or on the institution's own website.",
+        width: 480,
+        height: 320,
+      },
     },
     {
       title: "Dormant money, found",
       body: "Forgotten deposits are traced and attributed, via UDGAM and the DEA Fund.",
       emoji: "🪙",
       className: "",
+      image: {
+        src: "/media/app/dormant-dark.svg",
+        srcLight: "/media/app/dormant-light.svg",
+        alt: "A forgotten deposit traced via UDGAM, with masked balance.",
+        width: 480,
+        height: 320,
+      },
     },
     {
       title: "Your family's side",
       body: "After death is verified, your nominee is guided to the right information: what was left for them and where it lives.",
       emoji: "🕊️",
       className: "",
+      image: {
+        src: "/media/app/nominee-view-dark.svg",
+        srcLight: "/media/app/nominee-view-light.svg",
+        alt: "A sealed nominee view, locked until death is verified.",
+        width: 480,
+        height: 320,
+      },
     },
   ],
 };
@@ -138,6 +208,12 @@ export const journeysSection = {
     body: "Fetch your accounts, see your nominations, close the gaps today.",
     href: "/how-it-works",
     ctaLabel: "Explore the journey",
+    image: {
+      src: "/media/journeys/planner.jpg",
+      alt: "An elderly woman in a floral saree using a laptop at home.",
+      width: 1200,
+      height: 750,
+    },
   },
   nominee: {
     emoji: "🕊️",
@@ -145,18 +221,24 @@ export const journeysSection = {
     body: "Verify who you are, and get clear, verified information about what was left for you.",
     href: "/how-it-works",
     ctaLabel: "Explore the journey",
+    image: {
+      src: "/media/journeys/nominee.jpg",
+      alt: "A young man reading a document, calm and unhurried.",
+      width: 1200,
+      height: 750,
+    },
   },
 };
 
 export const willSection = {
   eyebrow: "The will route",
   heading: "For the things that need more than a nominee.",
-  body: "A house, a plot of land, a business: property doesn't move on nomination. MokshaSetu connects you with a lawyer over video to draft a will, you sign it with two witnesses, and we store the original in a sealed vault until the person you named needs it.",
+  body: "A house, a plot of land, a business: property doesn't move on nomination. MokshaSetu connects you with a lawyer over video to draft a will, you sign it with two witnesses, and you tell us where the signed will is kept — so the person you named can find it when it matters.",
   chips: [
     { icon: "⚖️", label: "100% of self-acquired property under the ISA, 1925" },
     { icon: "✍️", label: "Signed with two witnesses, a Section 63 requirement" },
-    { icon: "🔐", label: "Sealed, access-logged vault storage" },
-    { icon: "🕊️", label: "Released only after death is verified" },
+    { icon: "📍", label: "Will location recorded, update it any time" },
+    { icon: "🕊️", label: "Shared only after death is verified" },
   ],
   cta: { label: "See the will route", href: "/will" },
 };
@@ -248,6 +330,24 @@ export const guardrail = {
   body: "MokshaSetu informs the verified nominee and gives them one clear, verified picture of every asset left for them. The institution holds the money and deals with the family directly; nothing is settled through MokshaSetu.",
 };
 
+export const securityArt: SiteImage = {
+  src: "/media/art/sealed-vault-dark.svg",
+  srcLight: "/media/art/sealed-vault-light.svg",
+  alt: "",
+  width: 960,
+  height: 540,
+};
+
+export const closingBand = {
+  image: {
+    src: "/media/closing/diya-dusk.jpg",
+    alt: "Rows of lit clay diyas glowing along a wall at dusk.",
+    width: 2100,
+    height: 900,
+  },
+  line: "Take good care of what you leave behind.",
+};
+
 export const institutionsSection = {
   eyebrow: "For institutions",
   heading: "Unclaimed assets are your liability too.",
@@ -325,7 +425,7 @@ export const faqItems = [
   },
   {
     q: "How is my will drafted, signed and stored?",
-    a: "A lawyer we connect you with drafts the will with you over video. You print it and sign it in front of two witnesses who also sign, a legal requirement under Section 63 of the Act, and courier the original to MokshaSetu. It rests in a sealed, access-logged vault and is handed only to the person named in it, only after death is verified. We store and deliver the document; we never move money or take title.",
+    a: "A lawyer we connect you with drafts the will with you over video. You print it and sign it in front of two witnesses who also sign, a legal requirement under Section 63 of the Act, and keep the signed original wherever you choose — home locker, bank locker, or your lawyer's office. You record that location in MokshaSetu and can update it any time. After death is verified, the person named in the will is told where to find it. We record the location; we never hold the document, move money, or take title.",
   },
   {
     q: "Is MokshaSetu free?",
@@ -342,6 +442,12 @@ export const howItWorksPage = {
       quote:
         "Ten quiet minutes today can spare the people you love the hardest days of tomorrow.",
       sub: "It may feel unnecessary now. In adversity, it is the map your family will follow.",
+    },
+    image: {
+      src: "/media/how-it-works/quiet-ten-minutes.jpg",
+      alt: "A man leaning at an open train window, looking out, taking a quiet moment.",
+      width: 1440,
+      height: 810,
     },
   },
   plannerJourney: {
@@ -419,7 +525,7 @@ export const howItWorksPage = {
   willTeaser: {
     eyebrow: "Will & legal route",
     title: "Property needs more than nomination?",
-    body: "For self-acquired property, a will under the Indian Succession Act, 1925 can leave 100% of it to the person you choose. A remote lawyer helps you draft it, and MokshaSetu stores the signed original until it is needed.",
+    body: "For self-acquired property, a will under the Indian Succession Act, 1925 can leave 100% of it to the person you choose. A remote lawyer helps you draft it, you sign it with two witnesses, and MokshaSetu records where the signed will is kept — so it can be found when it matters.",
     cta: { label: "See the will route", href: "/will" },
   },
   behindTheScenes: {
@@ -438,7 +544,7 @@ export const willPage = {
   header: {
     eyebrow: "Will & legal route",
     title: "Leave nothing ambiguous.",
-    sub: "A lawyer helps you draft a will over video. You sign it with two witnesses, post the original to MokshaSetu, and we hold it in a sealed vault, released only to the person you named, only after death is verified.",
+    sub: "A lawyer helps you draft a will over video. You sign it with two witnesses, keep the signed original wherever you choose, and record its location in MokshaSetu — shared with the person you named only after death is verified.",
   },
   legalClarity: {
     eyebrow: "Legal clarity",
@@ -473,46 +579,52 @@ export const willPage = {
           "You print the executed draft at home and sign it in front of two witnesses, who also sign. Under Section 63 of the Act, two attesting witnesses are a legal requirement, not a formality.",
       },
       {
-        title: "Post the original to MokshaSetu",
+        title: "Keep it where you choose",
         content:
-          "You courier the signed physical original to us. The document is tracked from dispatch to arrival.",
+          "The signed original stays with you — a home locker, a bank locker, or your lawyer's office. MokshaSetu never takes the document.",
       },
       {
-        title: "Sealed vault storage",
+        title: "Record where it is",
         content:
-          "The original rests in tamper-evident, access-logged storage, insurance-grade, sealed, and untouched until it is needed.",
+          "You save the will's location in MokshaSetu: whose custody it is in and where to find it. Move it, and you update the record in seconds.",
       },
       {
-        title: "Delivered after death is verified",
+        title: "Found after death is verified",
         content:
-          "Once the state registry verifies the death, the same check as the nominee journey, the sealed original is handed to the person named in the will. Only to them.",
+          "Once the state registry verifies the death, the same check as the nominee journey, the person named in the will is told where the signed original is kept. Only them.",
       },
     ],
   },
   safetyCards: [
     {
+      icon: "📍",
+      title: "Location, not custody",
+      body: "MokshaSetu records where the signed will is kept. The document itself never leaves your hands.",
+    },
+    {
+      icon: "🔄",
+      title: "Updated in seconds",
+      body: "Move the will to a new locker or lawyer, and the record follows. The person you named always sees the latest location.",
+    },
+    {
       icon: "🔒",
-      title: "Tamper-evident seal",
-      body: "The original is sealed the day it arrives. Any interference is immediately visible.",
-    },
-    {
-      icon: "📝",
-      title: "Every access logged",
-      body: "Each time the document is touched, it is recorded. Nobody handles it silently.",
-    },
-    {
-      icon: "🏦",
-      title: "Insurance-grade storage",
-      body: "Built to bank-custody standards: fire, flood and access controlled.",
+      title: "Sealed until verified",
+      body: "The location stays private while you are alive. It is shared only after death is registry-verified.",
     },
     {
       icon: "🤝",
       title: "The named person only",
-      body: "Release happens only to the person named in the will, only after death is registry-verified.",
+      body: "Only the person named in the will is told where to find it — nobody else, at no other time.",
     },
   ],
   guardrailNote:
-    "We store and deliver the document. We never move money or take title. The will speaks for itself, and institutions deal with the people it names.",
+    "We record where the will is kept. We never hold the document, move money, or take title. The will speaks for itself, and institutions deal with the people it names.",
+  consultImage: {
+    src: "/media/will/lawyer-consult.jpg",
+    alt: "A video call open on a laptop while the viewer takes notes.",
+    width: 1440,
+    height: 810,
+  },
 };
 
 export const securityPage = {

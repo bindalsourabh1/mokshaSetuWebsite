@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SectionHeading } from "@/components/layout/section-heading";
-import { guardrail, indiaStack, securityPillars } from "@/lib/content";
+import { ThemedImage } from "@/components/layout/themed-image";
+import { guardrail, indiaStack, securityArt, securityPillars } from "@/lib/content";
 
 export function SecurityTeaser() {
   return (
@@ -36,6 +37,14 @@ export function SecurityTeaser() {
               </p>
             </div>
           ))}
+        </div>
+        <div aria-hidden className="mx-auto mt-14 max-w-3xl">
+          <ThemedImage
+            image={securityArt}
+            className="aspect-[16/9] overflow-hidden rounded-2xl border border-line shadow-[0_18px_60px_rgba(16,185,129,0.12)]"
+            imageClassName="object-cover"
+            sizes="(min-width: 768px) 66vw, 100vw"
+          />
         </div>
         <ul className="mt-10 flex flex-wrap items-center justify-center gap-2">
           {indiaStack.map((item) => (

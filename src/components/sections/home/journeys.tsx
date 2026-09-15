@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SectionHeading } from "@/components/layout/section-heading";
+import { ThemedImage } from "@/components/layout/themed-image";
 import { journeysSection } from "@/lib/content";
 
 export function JourneysSection() {
@@ -16,8 +17,20 @@ export function JourneysSection() {
             <Link
               key={journey.title}
               href={journey.href}
-              className="group rounded-2xl border border-line bg-card/[0.03] p-10 transition-all duration-300 hover:-translate-y-1 hover:border-emerald/40 hover:bg-emerald/[0.04] hover:shadow-[0_12px_40px_rgba(16,185,129,0.12)]"
+              className="group overflow-hidden rounded-2xl border border-line bg-card/[0.03] p-0 transition-all duration-300 hover:-translate-y-1 hover:border-emerald/40 hover:bg-emerald/[0.04] hover:shadow-[0_12px_40px_rgba(16,185,129,0.12)]"
             >
+              <div className="relative overflow-hidden">
+                <ThemedImage
+                  image={journey.image}
+                  className="aspect-[16/10]"
+                  imageClassName="brightness-95 light:brightness-100"
+                />
+                <div
+                  aria-hidden
+                  className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+                />
+              </div>
+              <div className="p-8">
               <span className="text-4xl" aria-hidden>
                 {journey.emoji}
               </span>
@@ -36,6 +49,7 @@ export function JourneysSection() {
                   →
                 </span>
               </span>
+              </div>
             </Link>
           ))}
         </div>

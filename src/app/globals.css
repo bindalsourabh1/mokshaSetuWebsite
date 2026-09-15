@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant light (&:where(html.light, html.light *));
+
 :root {
   --canvas: #0c1210;
   --canvas-deep: #070b09;

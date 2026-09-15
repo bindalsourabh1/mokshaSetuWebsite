@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="sealGlowL" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="doorL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eaf3ed"/>
+    </linearGradient>
+    <linearGradient id="ringL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="20" fill="#ffffff"/>
+  <rect width="960" height="540" rx="20" fill="url(#sealGlowL)"/>
+  <g stroke="#142019" stroke-opacity="0.06">
+    <line x1="0" y1="90" x2="960" y2="90"/><line x1="0" y1="180" x2="960" y2="180"/><line x1="0" y1="270" x2="960" y2="270"/><line x1="0" y1="360" x2="960" y2="360"/><line x1="0" y1="450" x2="960" y2="450"/>
+    <line x1="120" y1="0" x2="120" y2="540"/><line x1="240" y1="0" x2="240" y2="540"/><line x1="360" y1="0" x2="360" y2="540"/><line x1="480" y1="0" x2="480" y2="540"/><line x1="600" y1="0" x2="600" y2="540"/><line x1="720" y1="0" x2="720" y2="540"/><line x1="840" y1="0" x2="840" y2="540"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <rect x="96" y="238" width="196" height="64" rx="14" fill="#f4f7f5" stroke="#059669" stroke-opacity="0.4"/>
+    <circle cx="122" cy="270" r="9" fill="#059669" fill-opacity="0.15"/>
+    <text x="122" y="274" text-anchor="middle" font-size="10" fill="#059669">✓</text>
+    <text x="140" y="264" font-size="12" font-weight="600" fill="#142019">Aadhaar eKYC</text>
+    <text x="140" y="281" font-size="10" fill="#5a6a5f">Identity verified</text>
+    <rect x="668" y="238" width="196" height="64" rx="14" fill="#f4f7f5" stroke="#059669" stroke-opacity="0.4"/>
+    <circle cx="694" cy="270" r="9" fill="#059669" fill-opacity="0.15"/>
+    <text x="694" y="274" text-anchor="middle" font-size="10" fill="#059669">✓</text>
+    <text x="712" y="264" font-size="12" font-weight="600" fill="#142019">Death registry</text>
+    <text x="712" y="281" font-size="10" fill="#5a6a5f">Record confirmed</text>
+    <line x1="292" y1="270" x2="352" y2="270" stroke="#059669" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="5 5"/>
+    <line x1="608" y1="270" x2="668" y2="270" stroke="#059669" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <circle cx="480" cy="270" r="128" fill="none" stroke="url(#ringL)" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 8"/>
+  <circle cx="480" cy="270" r="104" fill="url(#doorL)" stroke="#059669" stroke-opacity="0.55" stroke-width="2"/>
+  <g fill="#059669">
+    <circle cx="480" cy="176" r="5"/><circle cx="574" cy="270" r="5"/><circle cx="480" cy="364" r="5"/><circle cx="386" cy="270" r="5"/>
+    <circle cx="546" cy="204" r="4" fill-opacity="0.7"/><circle cx="546" cy="336" r="4" fill-opacity="0.7"/><circle cx="414" cy="336" r="4" fill-opacity="0.7"/><circle cx="414" cy="204" r="4" fill-opacity="0.7"/>
+  </g>
+  <circle cx="480" cy="270" r="72" fill="none" stroke="#059669" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="446" y="240" width="68" height="72" rx="12" fill="#ffffff" stroke="url(#ringL)" stroke-width="2.5"/>
+  <path d="M462 240 v-10 a18 18 0 0 1 36 0 v10" fill="none" stroke="#059669" stroke-width="4"/>
+  <rect x="472" y="272" width="16" height="24" rx="8" fill="#059669"/>
+  <circle cx="480" cy="262" r="5" fill="#059669"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="408" y="424" width="144" height="34" rx="17" fill="#059669"/>
+    <text x="480" y="446" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="3" fill="#ffffff">E2E SEALED</text>
+    <text x="480" y="484" text-anchor="middle" font-size="12" fill="#5a6a5f">Readable only by a verified nominee, after death is verified.</text>
+  </g>
+</svg>

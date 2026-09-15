@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <rect width="480" height="320" rx="16" fill="#0f1a16"/>
+  <rect x="0.5" y="0.5" width="479" height="319" rx="15.5" fill="none" stroke="#10b981" stroke-opacity="0.22"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#eff5f2">Nominees on file</text>
+  <text x="24" y="58" font-family="system-ui, sans-serif" font-size="11" fill="#8c9791">As held by your institutions</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="24" y="76" width="432" height="64" rx="10" fill="#14201b"/>
+    <circle cx="50" cy="108" r="11" fill="#10b981" fill-opacity="0.18"/>
+    <text x="70" y="104" font-size="12" fill="#eff5f2">Savings account</text>
+    <text x="70" y="121" font-size="10" fill="#8c9791">Nominee •••••</text>
+    <rect x="356" y="96" width="76" height="24" rx="12" fill="#10b981" fill-opacity="0.14" stroke="#6ee7b7" stroke-opacity="0.5"/>
+    <text x="394" y="112" text-anchor="middle" font-size="10" fill="#6ee7b7">Named</text>
+    <rect x="24" y="148" width="432" height="64" rx="10" fill="#14201b"/>
+    <circle cx="50" cy="180" r="11" fill="#f87171" fill-opacity="0.18"/>
+    <text x="70" y="176" font-size="12" fill="#eff5f2">Demat account</text>
+    <text x="70" y="193" font-size="10" fill="#8c9791">No record found</text>
+    <rect x="336" y="168" width="96" height="24" rx="12" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.55"/>
+    <text x="384" y="184" text-anchor="middle" font-size="10" fill="#f87171">No nominee</text>
+    <rect x="24" y="220" width="432" height="64" rx="10" fill="#14201b"/>
+    <circle cx="50" cy="252" r="11" fill="#10b981" fill-opacity="0.18"/>
+    <text x="70" y="248" font-size="12" fill="#eff5f2">Life insurance policy</text>
+    <text x="70" y="265" font-size="10" fill="#8c9791">Nominee •••••</text>
+    <rect x="356" y="240" width="76" height="24" rx="12" fill="#10b981" fill-opacity="0.14" stroke="#6ee7b7" stroke-opacity="0.5"/>
+    <text x="394" y="256" text-anchor="middle" font-size="10" fill="#6ee7b7">Named</text>
+  </g>
+</svg>

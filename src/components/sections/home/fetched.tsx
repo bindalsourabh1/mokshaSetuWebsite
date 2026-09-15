@@ -1,19 +1,19 @@
 import { FlipWords } from "@/components/ui/aceternity/flip-words";
 import { BentoGrid, BentoGridItem } from "@/components/ui/aceternity/bento-grid";
 import { SectionHeading } from "@/components/layout/section-heading";
-import { fetchedSection } from "@/lib/content";
+import { ThemedImage } from "@/components/layout/themed-image";
+import { fetchedSection, type SiteImage } from "@/lib/content";
 
-function TileHeader({ emoji }: { emoji: string }) {
+function TileHeader({ image }: { image: SiteImage }) {
   return (
-    <div className="relative flex h-32 items-center justify-center overflow-hidden rounded-xl border border-line bg-gradient-to-br from-emerald/20 via-graphite-deep to-graphite">
+    <div className="relative h-32 overflow-hidden rounded-xl border border-line bg-gradient-to-br from-emerald/15 via-graphite-deep to-graphite">
       <div className="absolute inset-0 bg-grid-graphite opacity-40" />
-      <div
-        aria-hidden
-        className="absolute -bottom-10 left-1/2 h-24 w-40 -translate-x-1/2 rounded-full bg-emerald/25 blur-2xl"
+      <ThemedImage
+        image={image}
+        className="h-full"
+        imageClassName="object-contain p-2"
+        sizes="(min-width: 768px) 33vw, 100vw"
       />
-      <span className="relative text-4xl" aria-hidden>
-        {emoji}
-      </span>
     </div>
   );
 }
@@ -37,8 +37,8 @@ export function FetchedSection() {
               className={item.className}
               title={item.title}
               description={item.body}
-              header={<TileHeader emoji={item.emoji} />}
-              icon={null}
+              header={<TileHeader image={item.image} />}
+              icon={<span aria-hidden>{item.emoji}</span>}
             />
           ))}
         </BentoGrid>
