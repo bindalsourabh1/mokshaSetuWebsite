@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#ffffff"/>
+  <defs>
+    <radialGradient id="glowL" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#142019" stroke-opacity="0.06">
+    <path d="M0 60h960M0 150h960M0 240h960M0 330h960M0 420h960M0 510h960"/>
+    <path d="M60 0v540M150 0v540M240 0v540M330 0v540M420 0v540M510 0v540M600 0v540M690 0v540M780 0v540M870 0v540"/>
+  </g>
+  <rect width="960" height="540" fill="url(#glowL)"/>
+  <g fill="none" stroke="#059669">
+    <circle cx="480" cy="270" r="150" stroke-opacity="0.35"/>
+    <circle cx="480" cy="270" r="190" stroke-opacity="0.22"/>
+    <circle cx="480" cy="270" r="230" stroke-opacity="0.12" stroke-dasharray="6 10"/>
+  </g>
+  <circle cx="480" cy="270" r="108" fill="#f4f7f5" stroke="#059669" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="480" cy="270" r="96" fill="none" stroke="#059669" stroke-opacity="0.25"/>
+  <g stroke="#059669" stroke-width="3" fill="none" stroke-linecap="round">
+    <circle cx="480" cy="262" r="20"/>
+    <path d="M480 282v22M470 296h20" stroke-opacity="0.85"/>
+  </g>
+  <circle cx="480" cy="262" r="4" fill="#059669"/>
+  <g stroke="#059669" stroke-opacity="0.3">
+    <path d="M480 8v60M480 472v60M8 270h60M892 270h60"/>
+  </g>
+  <text x="480" y="516" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#5a6a5f">E2E</text>
+</svg>

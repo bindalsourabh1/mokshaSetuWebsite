@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { PageHeader } from "@/components/layout/page-header";
 import { FinalCta } from "@/components/sections/home/final-cta";
 import { SectionHeading } from "@/components/layout/section-heading";
-import { guardrail, indiaStack, securityPage, securityPillars } from "@/lib/content";
+import { guardrail, indiaStack, securityArt, securityPage, securityPillars } from "@/lib/content";
+import { ThemedImage } from "@/components/layout/themed-image";
 
 export const metadata: Metadata = {
   title: "Security",
@@ -44,6 +45,14 @@ export default function SecurityPage() {
                 </p>
               </div>
             ))}
+          </div>
+          <div aria-hidden className="mt-10">
+            <ThemedImage
+              image={securityArt}
+              className="mx-auto aspect-[16/9] max-w-3xl rounded-xl border border-line bg-card/[0.03]"
+              imageClassName="object-contain p-1"
+              sizes="(min-width: 768px) 66vw, 100vw"
+            />
           </div>
         </div>
       </section>

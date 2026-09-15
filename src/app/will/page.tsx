@@ -4,6 +4,7 @@ import { SectionHeading } from "@/components/layout/section-heading";
 import { Timeline } from "@/components/ui/aceternity/timeline";
 import { FinalCta } from "@/components/sections/home/final-cta";
 import { willPage } from "@/lib/content";
+import { ThemedImage } from "@/components/layout/themed-image";
 
 export const metadata: Metadata = {
   title: "Will & legal route",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function WillPage() {
-  const { header, legalClarity, journey, safetyCards, guardrailNote } =
+  const { header, legalClarity, journey, safetyCards, guardrailNote, consultImage, vaultImage } =
     willPage;
 
   return (
@@ -21,6 +22,17 @@ export default function WillPage() {
       <section className="py-20">
         <div className="mx-auto max-w-4xl px-6">
           <SectionHeading eyebrow={legalClarity.eyebrow} title={legalClarity.heading} />
+          <div className="relative mx-auto mt-12 max-w-3xl overflow-hidden rounded-2xl border border-line">
+            <ThemedImage
+              image={consultImage}
+              className="aspect-[16/9]"
+              imageClassName="brightness-95 light:brightness-100"
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+            />
+          </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {legalClarity.cards.map((card) => (
               <article
@@ -61,6 +73,17 @@ export default function WillPage() {
             eyebrow="Safety of the original"
             title="A physical document, held to digital standards"
           />
+          <div className="relative mx-auto mt-12 max-w-3xl overflow-hidden rounded-2xl border border-line">
+            <ThemedImage
+              image={vaultImage}
+              className="aspect-[16/9]"
+              imageClassName="brightness-95 light:brightness-100"
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+            />
+          </div>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {safetyCards.map((card) => (
               <article

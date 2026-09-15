@@ -9,6 +9,7 @@ import { SecurityTeaser } from "@/components/sections/home/security-teaser";
 import { InstitutionsSection } from "@/components/sections/home/institutions";
 import { FaqTeaser } from "@/components/sections/home/faq-teaser";
 import { FinalCta } from "@/components/sections/home/final-cta";
+import { ClosingBand } from "@/components/sections/home/closing-band";
 
 export default function HomePage() {
   return (
@@ -24,6 +25,7 @@ export default function HomePage() {
       <InstitutionsSection />
       <FaqTeaser />
       <FinalCta />
+      <ClosingBand />
     </>
   );
 }

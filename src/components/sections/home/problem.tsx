@@ -1,3 +1,5 @@
+import { ThemedImage } from "@/components/layout/themed-image";
+import type { SiteImage } from "@/lib/content";
 import { problemSection } from "@/lib/content";
 
 function StoryCard({
@@ -5,11 +7,13 @@ function StoryCard({
   title,
   body,
   tone,
+  image,
 }: {
   role: string;
   title: string;
   body: string;
   tone: "planner" | "family";
+  image: SiteImage;
 }) {
   return (
     <div
@@ -19,6 +23,17 @@ function StoryCard({
           : "rounded-2xl border border-brand-red/30 bg-brand-red/[0.05] p-8"
       }
     >
+      <div className="relative overflow-hidden rounded-2xl border border-line">
+        <ThemedImage
+          image={image}
+          className="aspect-[4/3]"
+          imageClassName="brightness-95 light:brightness-100"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+        />
+      </div>
       <p
         className={
           tone === "planner"
@@ -54,12 +69,14 @@ export function ProblemSection() {
             title={problemSection.plannerCard.title}
             body={problemSection.plannerCard.body}
             tone="planner"
+            image={problemSection.plannerCard.image}
           />
           <StoryCard
             role={problemSection.familyCard.role}
             title={problemSection.familyCard.title}
             body={problemSection.familyCard.body}
             tone="family"
+            image={problemSection.familyCard.image}
           />
           <div
             aria-hidden

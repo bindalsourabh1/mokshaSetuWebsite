@@ -2,6 +2,14 @@
 // Components render this data — no strings are hardcoded in components.
 // Brand rule: the product is MokshaSetu. Never write "Virasat" anywhere.
 
+export type SiteImage = {
+  src: string;
+  srcLight?: string;
+  alt: string;
+  width: number;
+  height: number;
+};
+
 export const brand = {
   name: "MokshaSetu",
   tagline: "The bridge between what you built and who you built it for.",
@@ -28,6 +36,21 @@ export const hero = {
   headlineEmphasis: "Don't let the money get lost after you.",
   sub: "MokshaSetu fetches every account, policy and nomination straight from your institutions, so your family never has to chase what you left behind.",
   secondaryCta: { label: "See how it works", href: "/how-it-works" },
+  showcase: {
+    photo: {
+      src: "/media/hero/family-evening.jpg",
+      alt: "Three generations of a family standing together in the doorway of their home.",
+      width: 1600,
+      height: 1000,
+    },
+    panel: {
+      src: "/media/app/assets-summary-dark.svg",
+      srcLight: "/media/app/assets-summary-light.svg",
+      alt: "The MokshaSetu app listing fetched accounts, with one account flagged as having no nominee.",
+      width: 720,
+      height: 520,
+    },
+  },
   verifyChips: [
     { icon: "✓", label: "Fetched from institutions" },
     { icon: "✓", label: "Verified on the India Stack" },
@@ -81,11 +104,23 @@ export const problemSection = {
     role: "The one who saved",
     title: "Thirty years of building",
     body: "He saved for thirty years: bank accounts, PPF, LIC, demat. Every rupee set aside for his family, in accounts they never saw.",
+    image: {
+      src: "/media/story/the-saver.jpg",
+      alt: "An older man at a wooden table, his hand resting on a pile of printed documents.",
+      width: 1200,
+      height: 900,
+    },
   },
   familyCard: {
     role: "The ones he saved it for",
     title: "Two years of chasing",
     body: "When he passed, they spent two years finding accounts, writing letters and visiting branches, and still lost ₹14 lakh to the chaos.",
+    image: {
+      src: "/media/story/the-family.jpg",
+      alt: "A couple at their dining table working through paperwork with a notebook and laptop.",
+      width: 1200,
+      height: 900,
+    },
   },
   closing:
     "MokshaSetu closes that loop. Prepare once on one end, your family finds clarity on the other.",
@@ -101,30 +136,65 @@ export const fetchedSection = {
       body: "Via the Account Aggregator framework, your bank, demat, PPF and insurance accounts appear in one place, fetched with your explicit consent, never typed by hand.",
       emoji: "🔍",
       className: "md:col-span-2",
+      image: {
+        src: "/media/app/discovery-dark.svg",
+        srcLight: "/media/app/discovery-light.svg",
+        alt: "A list of fetched accounts with masked balances and a consent-active badge.",
+        width: 960,
+        height: 380,
+      },
     },
     {
       title: "See real nominations",
       body: "See the nominees each institution already holds on file. Accounts with no nominee are flagged in red.",
       emoji: "📋",
       className: "",
+      image: {
+        src: "/media/app/nominations-dark.svg",
+        srcLight: "/media/app/nominations-light.svg",
+        alt: "Three asset rows with nominee slots masked, one flagged in red as having no nominee.",
+        width: 480,
+        height: 320,
+      },
     },
     {
       title: "Add nominees the right way",
       body: "Tie-up institutions let you add nominees in-app. For everyone else, we take you straight to your institution's official website. Nominees are informed they've been added, but they see nothing until death is verified.",
       emoji: "🔗",
       className: "",
+      image: {
+        src: "/media/app/add-nominee-dark.svg",
+        srcLight: "/media/app/add-nominee-light.svg",
+        alt: "Two options to add a nominee: in-app, or continue on the institution's own website.",
+        width: 480,
+        height: 320,
+      },
     },
     {
       title: "Dormant money, found",
       body: "Forgotten deposits are traced and attributed, via UDGAM and the DEA Fund.",
       emoji: "🪙",
       className: "",
+      image: {
+        src: "/media/app/dormant-dark.svg",
+        srcLight: "/media/app/dormant-light.svg",
+        alt: "A traced deposit row with a coin glyph, captioned as traced via UDGAM.",
+        width: 480,
+        height: 320,
+      },
     },
     {
       title: "Your family's side",
       body: "After death is verified, your nominee is guided to the right information: what was left for them and where it lives.",
       emoji: "🕊️",
       className: "",
+      image: {
+        src: "/media/app/nominee-view-dark.svg",
+        srcLight: "/media/app/nominee-view-light.svg",
+        alt: "A locked panel with a padlock, captioned as sealed until death is verified.",
+        width: 480,
+        height: 320,
+      },
     },
   ],
 };
@@ -138,6 +208,12 @@ export const journeysSection = {
     body: "Fetch your accounts, see your nominations, close the gaps today.",
     href: "/how-it-works",
     ctaLabel: "Explore the journey",
+    image: {
+      src: "/media/journeys/planner.jpg",
+      alt: "An elderly woman in a floral saree using a laptop at home.",
+      width: 1200,
+      height: 750,
+    },
   },
   nominee: {
     emoji: "🕊️",
@@ -145,6 +221,12 @@ export const journeysSection = {
     body: "Verify who you are, and get clear, verified information about what was left for you.",
     href: "/how-it-works",
     ctaLabel: "Explore the journey",
+    image: {
+      src: "/media/journeys/nominee.jpg",
+      alt: "A young man reading a document, calm and unhurried.",
+      width: 1200,
+      height: 750,
+    },
   },
 };
 
@@ -158,6 +240,12 @@ export const willSection = {
     { icon: "🔐", label: "Sealed, access-logged vault storage" },
     { icon: "🕊️", label: "Released only after death is verified" },
   ],
+  image: {
+    src: "/media/will/signing-witnesses.jpg",
+    alt: "A hand signing a printed document on a table, with two other people seated alongside.",
+    width: 1440,
+    height: 810,
+  },
   cta: { label: "See the will route", href: "/will" },
 };
 
@@ -343,6 +431,12 @@ export const howItWorksPage = {
         "Ten quiet minutes today can spare the people you love the hardest days of tomorrow.",
       sub: "It may feel unnecessary now. In adversity, it is the map your family will follow.",
     },
+    image: {
+      src: "/media/how-it-works/quiet-ten-minutes.jpg",
+      alt: "A man leaning at an open train window, looking out, taking a quiet moment.",
+      width: 1440,
+      height: 810,
+    },
   },
   plannerJourney: {
     emoji: "🌱",
@@ -434,7 +528,37 @@ export const howItWorksPage = {
   },
 };
 
+export const securityArt: SiteImage = {
+  src: "/media/art/sealed-vault-dark.svg",
+  srcLight: "/media/art/sealed-vault-light.svg",
+  alt: "",
+  width: 960,
+  height: 540,
+};
+
+export const closingBand = {
+  image: {
+    src: "/media/closing/diya-dusk.jpg",
+    alt: "Rows of lit clay diyas glowing along a wall at dusk.",
+    width: 2100,
+    height: 900,
+  },
+  line: "Take good care of what you leave behind.",
+};
+
 export const willPage = {
+  consultImage: {
+    src: "/media/will/lawyer-consult.jpg",
+    alt: "A video call open on a laptop while the viewer takes notes.",
+    width: 1440,
+    height: 810,
+  },
+  vaultImage: {
+    src: "/media/will/sealed-vault.jpg",
+    alt: "A corridor of numbered safe-deposit drawers leading to a closed door.",
+    width: 1440,
+    height: 810,
+  },
   header: {
     eyebrow: "Will & legal route",
     title: "Leave nothing ambiguous.",

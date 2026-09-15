@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <rect width="480" height="320" rx="20" fill="#0f1a16"/>
+  <rect x="0.5" y="0.5" width="479" height="319" rx="19.5" fill="none" stroke="#10b981" stroke-opacity="0.22"/>
+  <text x="28" y="42" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#eff5f2">Dormant money, found</text>
+  <text x="28" y="61" font-family="system-ui, sans-serif" font-size="11" fill="#8c9791">Forgotten deposits, traced and attributed</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="28" y="86" width="424" height="72" rx="12" fill="#14201b"/>
+    <circle cx="66" cy="122" r="16" fill="#10b981" fill-opacity="0.2" stroke="#6ee7b7" stroke-opacity="0.4"/>
+    <text x="66" y="127" text-anchor="middle" font-size="14" fill="#6ee7b7">₹</text>
+    <text x="96" y="116" font-size="13" fill="#eff5f2">Unclaimed deposit</text>
+    <text x="96" y="135" font-size="11" fill="#8c9791">Holder details matched to your family</text>
+
+    <rect x="28" y="172" width="424" height="48" rx="12" fill="#10b981" fill-opacity="0.1" stroke="#6ee7b7" stroke-opacity="0.4"/>
+    <circle cx="52" cy="196" r="8" fill="#10b981" fill-opacity="0.25"/>
+    <path d="M48.5 196l2.5 2.5 4.5-5" stroke="#6ee7b7" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <text x="72" y="201" font-size="12" fill="#6ee7b7">Traced via UDGAM</text>
+
+    <rect x="28" y="234" width="424" height="14" rx="7" fill="#14201b" fill-opacity="0.5"/>
+    <rect x="28" y="256" width="360" height="14" rx="7" fill="#14201b" fill-opacity="0.35"/>
+    <text x="28" y="298" font-size="10" fill="#8c9791">DEA Fund claims are filed with the institution, by name</text>
+  </g>
+</svg>

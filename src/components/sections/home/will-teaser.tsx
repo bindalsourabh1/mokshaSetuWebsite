@@ -1,5 +1,6 @@
 import { SectionHeading } from "@/components/layout/section-heading";
 import { PrimaryCta } from "@/components/layout/cta-buttons";
+import { ThemedImage } from "@/components/layout/themed-image";
 import { willSection } from "@/lib/content";
 
 export function WillTeaser() {
@@ -18,6 +19,19 @@ export function WillTeaser() {
         <p className="mx-auto mt-6 max-w-2xl leading-relaxed text-mist/70">
           {willSection.body}
         </p>
+        <div className="mx-auto mt-10 max-w-2xl">
+          <div className="relative overflow-hidden rounded-2xl border border-line">
+            <ThemedImage
+              image={willSection.image}
+              className="aspect-[16/9]"
+              imageClassName="brightness-95 light:brightness-100"
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/20 to-transparent"
+            />
+          </div>
+        </div>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {willSection.chips.map((chip) => (
             <li

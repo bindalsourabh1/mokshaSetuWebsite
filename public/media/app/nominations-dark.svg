@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <rect width="480" height="320" rx="20" fill="#0f1a16"/>
+  <rect x="0.5" y="0.5" width="479" height="319" rx="19.5" fill="none" stroke="#10b981" stroke-opacity="0.22"/>
+  <text x="28" y="42" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#eff5f2">Nominees on file</text>
+  <text x="28" y="61" font-family="system-ui, sans-serif" font-size="11" fill="#8c9791">As recorded by each institution</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="28" y="80" width="424" height="56" rx="12" fill="#14201b"/>
+    <text x="48" y="104" font-size="12" fill="#eff5f2">Savings account · •••• 4821</text>
+    <text x="48" y="122" font-size="11" fill="#8c9791">Nominee</text>
+    <text x="452" y="113" text-anchor="end" font-size="12" fill="#eff5f2">•••••</text>
+
+    <rect x="28" y="146" width="424" height="56" rx="12" fill="#14201b"/>
+    <text x="48" y="170" font-size="12" fill="#eff5f2">Life insurance · •••• 7390</text>
+    <text x="48" y="188" font-size="11" fill="#8c9791">Nominee</text>
+    <text x="452" y="179" text-anchor="end" font-size="12" fill="#eff5f2">•••••</text>
+
+    <rect x="28" y="212" width="424" height="56" rx="12" fill="#f87171" fill-opacity="0.08" stroke="#f87171" stroke-opacity="0.45"/>
+    <text x="48" y="236" font-size="12" fill="#eff5f2">Demat account · •••• 1156</text>
+    <text x="48" y="254" font-size="11" fill="#8c9791">Nominee</text>
+    <rect x="366" y="228" width="86" height="24" rx="12" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.55"/>
+    <text x="409" y="244" text-anchor="middle" font-size="10" fill="#f87171">No nominee</text>
+
+    <rect x="28" y="278" width="424" height="14" rx="7" fill="#14201b" fill-opacity="0.5"/>
+ <text x="28" y="310" font-size="10" fill="#8c9791">Fix the gaps before your family has to find them</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <rect width="480" height="320" rx="20" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="479" height="319" rx="19.5" fill="none" stroke="#059669" stroke-opacity="0.28"/>
+  <text x="28" y="42" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#142019">For the verified nominee</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="90" y="76" width="300" height="196" rx="16" fill="#f4f7f5"/>
+    <circle cx="240" cy="132" r="26" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.4"/>
+    <rect x="230" y="124" width="20" height="15" rx="3" fill="#059669"/>
+    <path d="M234 124v-4a6 6 0 0112 0v4" stroke="#059669" stroke-width="2" fill="none"/>
+    <circle cx="240" cy="131" r="2.2" fill="#ffffff"/>
+    <text x="240" y="182" text-anchor="middle" font-size="12" font-weight="600" fill="#142019">Sealed until death is verified</text>
+    <rect x="120" y="200" width="240" height="10" rx="5" fill="#5a6a5f" fill-opacity="0.25"/>
+    <rect x="120" y="218" width="200" height="10" rx="5" fill="#5a6a5f" fill-opacity="0.18"/>
+    <rect x="120" y="236" width="170" height="10" rx="5" fill="#5a6a5f" fill-opacity="0.12"/>
+
+    <text x="28" y="304" font-size="10" fill="#5a6a5f">After verification, everything left for them, in one place</text>
+  </g>
+</svg>
