@@ -10,7 +10,7 @@ One person saves for their family their whole life. After they're gone, that sam
 
 - **Fetched, not typed** — assets and existing nominations come straight from institutions via the Account Aggregator framework; no-nominee accounts are flagged in red; adding a nominee happens via institution tie-ups or a redirect to the institution's own website.
 - **Two journeys, one bridge** — the planner sets everything up once; the nominee claims with dignity after verification.
-- **The will route** — a remote lawyer helps you draft a will (Indian Succession Act 1925: non-Muslims may bequeath 100% of self-acquired, non-ancestral property); you sign it with two witnesses and post the original to us — we store it in a sealed vault and hand it to the person named after death is verified.
+- **The will route** — a remote lawyer helps you draft a will (Indian Succession Act 1925: non-Muslims may bequeath 100% of self-acquired, non-ancestral property); you sign it with two witnesses, keep the signed original where you choose, and record its location in MokshaSetu — shared with the person named only after death is verified.
 - **We verify; we never move money or take title** — the verified nominee is informed and sees one clear, verified picture of every asset left for them; the institution holds the money and deals with the family directly.
 
 ## Stack
